@@ -1,115 +1,114 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2026-12-05T09:02:10Z UTC — refresh every 60 min_
+_Auto-generated at 2026-12-05T17:58:15Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
-- 🟠 TVL 24h Change Pct: TVL dropped 9.2% in 24h
-- 🟠 Coordinated Drawdown: Coordinated drawdown: price, TVL and/or DEX volume falling together — SOL price=-13.9, TVL=-9.2, DEX volume=-5.9
-- 🔵 Validators Delinquent: 35 validators delinquent (0.15% of stake)
-- 🔵 SOL Price 24h Change Pct: SOL price dropped 13.9% in 24h
-- 🔵 DEX Volume 24h Change Pct: DEX volume dropped 5.9% in 24h
+- 🟠 Coordinated Drawdown: Coordinated drawdown: price, TVL and/or DEX volume falling together — SOL price=-10.9, DEX volume=-6.5
+- 🔵 Validators Delinquent: 36 validators delinquent (0.06% of stake)
+- 🔵 SOL Price 24h Change Pct: SOL price dropped 10.9% in 24h
+- 🔵 DEX Volume 24h Change Pct: DEX volume dropped 6.5% in 24h
 
 ## ❤️ Solana Health Score
 
-58.3/100 — AT-RISK (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+69.1/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
 | price_trend | 0.0 |
 | slot_time | 100.0 |
-| tps | 15.6 |
-| tvl_trend | 0.0 |
-| validators | 97.0 |
+| tps | 35.0 |
+| tvl_trend | 57.0 |
+| validators | 98.8 |
 
 ## Network Performance
 
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 234.19 |
-| Peak TPS | 273.67 |
-| Non-vote TPS | 234.19 |
-| Avg slot time | 0.2130 s |
-| Slot | 477,718,786 |
-| Block height | 455,728,976 |
+| Avg TPS (10 samples) | 525.75 |
+| Peak TPS | 651.51 |
+| Non-vote TPS | 525.75 |
+| Avg slot time | 0.2150 s |
+| Slot | 477,869,315 |
+| Block height | 455,879,269 |
 
 ### Epoch
 
-- Epoch 1105 — 83.05% complete (358,785/432,000 slots)
-- Slots remaining: 73,215
-- Total transactions (all-time): 569,821,104,594
+- Epoch 1106 — 17.90% complete (77,314/432,000 slots)
+- Slots remaining: 354,686
+- Total transactions (all-time): 569,888,767,117
 
 ## Validators
 
 | Metric | Value |
 |---|---|
 | Active validators | 638 |
-| Delinquent validators | 35 |
-| Total active stake | 419,736,632 SOL |
-| Delinquent stake | 644,585 SOL (0.15%) |
-| Avg commission | 13.39% |
-| Nakamoto coefficient | 18 (validators controlling >33% of active stake) |
+| Delinquent validators | 36 |
+| Total active stake | 415,871,088 SOL |
+| Delinquent stake | 247,790 SOL (0.06%) |
+| Avg commission | 13.22% |
+| Nakamoto coefficient | 17 (validators controlling >33% of active stake) |
 
 ### Top 20 Validators by Stake
 
 | Rank | Vote Account (prefix) | Stake (SOL) | Stake % | Commission |
 |---|---|---|---|---|
-| 1 | he1iusun… | 16,534,505 | 3.93% | 0% |
-| 2 | CcaHc2L4… | 15,961,737 | 3.80% | 7% |
-| 3 | 3N7s9zXM… | 11,618,887 | 2.76% | 0% |
-| 4 | 8GbwASqd… | 10,148,858 | 2.41% | 0% |
-| 5 | 51JBzSTU… | 9,955,170 | 2.37% | 10% |
-| 6 | 26pV97Ce… | 9,122,522 | 2.17% | 7% |
-| 7 | CatzoSMU… | 8,883,102 | 2.11% | 5% |
-| 8 | 9QU2QSxh… | 8,082,522 | 1.92% | 7% |
-| 9 | DumiCKHV… | 6,950,725 | 1.65% | 0% |
-| 10 | CvSb7wdQ… | 6,473,754 | 1.54% | 5% |
-| 11 | DdCNGDpP… | 6,315,698 | 1.50% | 5% |
-| 12 | GHViLgbr… | 6,015,392 | 1.43% | 10% |
-| 13 | HimWQUK6… | 4,715,353 | 1.12% | 8% |
-| 14 | HZKopZYv… | 4,477,330 | 1.07% | 100% |
-| 15 | FKsC411d… | 4,367,334 | 1.04% | 7% |
-| 16 | 3JD3jMmn… | 4,363,016 | 1.04% | 0% |
-| 17 | 2tucttro… | 4,339,455 | 1.03% | 5% |
-| 18 | 3ZYJxzCe… | 4,131,173 | 0.98% | 100% |
-| 19 | AZoCYB4V… | 4,044,149 | 0.96% | 100% |
-| 20 | EcEowA4G… | 4,007,193 | 0.95% | 100% |
+| 1 | he1iusun… | 16,348,281 | 3.93% | 0% |
+| 2 | CcaHc2L4… | 16,113,945 | 3.87% | 7% |
+| 3 | 3N7s9zXM… | 11,313,499 | 2.72% | 0% |
+| 4 | 8GbwASqd… | 10,150,719 | 2.44% | 0% |
+| 5 | 51JBzSTU… | 10,001,630 | 2.40% | 10% |
+| 6 | 26pV97Ce… | 9,016,646 | 2.17% | 7% |
+| 7 | CatzoSMU… | 8,863,798 | 2.13% | 5% |
+| 8 | 9QU2QSxh… | 7,924,552 | 1.90% | 7% |
+| 9 | DumiCKHV… | 6,929,095 | 1.67% | 0% |
+| 10 | DdCNGDpP… | 6,367,830 | 1.53% | 5% |
+| 11 | CvSb7wdQ… | 6,359,805 | 1.53% | 5% |
+| 12 | GHViLgbr… | 6,010,181 | 1.44% | 10% |
+| 13 | HimWQUK6… | 4,715,852 | 1.13% | 8% |
+| 14 | HZKopZYv… | 4,477,330 | 1.08% | 100% |
+| 15 | 2tucttro… | 4,439,527 | 1.07% | 5% |
+| 16 | FKsC411d… | 4,368,995 | 1.05% | 7% |
+| 17 | 3ZYJxzCe… | 4,115,808 | 0.99% | 100% |
+| 18 | EcEowA4G… | 4,026,599 | 0.97% | 100% |
+| 19 | AZoCYB4V… | 4,016,673 | 0.97% | 100% |
+| 20 | HkFuE9NJ… | 3,967,905 | 0.95% | 100% |
 
 ## Economics
 
 | Metric | Value |
 |---|---|
-| SOL price | $57.60 (-13.94% 24h) |
-| TVL | $4,035,366,433.10 (-9.21% 24h) |
-| DEX volume 24h | $2,383,109,754.91 (-5.91%) |
-| Stablecoin supply | $12,027,089,515.69 |
+| SOL price | $56.94 (-10.90% 24h) |
+| TVL | $3,889,846,697.47 (+0.70% 24h) |
+| DEX volume 24h | $2,369,211,062.91 (-6.46%) |
+| Stablecoin supply | $12,033,442,734.34 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 593,002,376 SOL
-- Non-circulating: 45,707,894 SOL
+- Circulating: 593,057,198 SOL
+- Non-circulating: 45,713,920 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $4,035,366,433.10 | $2,383,109,754.91 | $12,027,089,515.69 |
-| Ethereum | $31,709,234,647.32 | $3,863,804,769.13 | $127,826,549,697.09 |
-| Base | $3,634,838,468.64 | $1,995,913,169.73 | $5,011,613,138.44 |
-| Tron | $3,712,455,857.25 | $155,798,671 | $93,004,433,878.52 |
-| Arbitrum | $1,029,490,732.72 | $451,982,516.89 | $3,462,689,185.23 |
+| Solana | $3,889,846,697.47 | $2,369,211,062.91 | $12,033,442,734.34 |
+| Ethereum | $30,255,241,306.42 | $3,863,804,325.13 | $127,316,596,516.40 |
+| Base | $3,468,298,096.91 | $1,995,912,926.73 | $5,038,664,057.66 |
+| Tron | $3,604,145,632.84 | $155,798,671 | $93,025,012,676.30 |
+| Arbitrum | $987,883,533.23 | $451,982,466.89 | $3,622,907,522.79 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 234.19 | 1,060.92 | 3th |
-| Slot time (s) | 0.21 | 0.22 | 12th |
-| TVL (USD) | 4,035,366,433.10 | 5,889,121,161.22 | 0th |
-| SOL price (USD) | 57.60 | 102.58 | 0th |
-| DEX volume 24h (USD) | 2,383,109,754.91 | 2,117,238,596.23 | 64th |
+| Avg TPS | 525.75 | 1,055.25 | 36th |
+| Slot time (s) | 0.21 | 0.22 | 33th |
+| TVL (USD) | 3,889,846,697.47 | 5,887,861,931.18 | 0th |
+| SOL price (USD) | 56.94 | 102.48 | 0th |
+| DEX volume 24h (USD) | 2,369,211,062.91 | 2,117,396,479.19 | 64th |
 
 ## Ecosystem / Development News
 
