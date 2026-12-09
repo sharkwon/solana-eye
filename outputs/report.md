@@ -1,21 +1,21 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2026-12-09T05:42:32Z UTC — refresh every 60 min_
+_Auto-generated at 2026-12-09T20:55:20Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
-- 🔵 Validators Delinquent: 37 validators delinquent (0.05% of stake)
-- 🔵 DEX Volume 24h Change Pct: DEX volume dropped 15.7% in 24h
+- 🔵 Validators Delinquent: 39 validators delinquent (0.05% of stake)
+- 🔵 DEX Volume 24h Change Pct: DEX volume dropped 27.8% in 24h
 
 ## ❤️ Solana Health Score
 
-69.1/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+76.4/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
-| price_trend | 47.1 |
+| price_trend | 79.0 |
 | slot_time | 100.0 |
-| tps | 18.3 |
-| tvl_trend | 60.1 |
+| tps | 35.7 |
+| tvl_trend | 56.3 |
 | validators | 99.0 |
 
 ## Network Performance
@@ -23,98 +23,98 @@ _Auto-generated at 2026-12-09T05:42:32Z UTC — refresh every 60 min_
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 274.54 |
-| Peak TPS | 327.30 |
-| Non-vote TPS | 274.54 |
-| Avg slot time | 0.2130 s |
-| Slot | 479,282,078 |
-| Block height | 457,290,558 |
+| Avg TPS (10 samples) | 536.01 |
+| Peak TPS | 670.18 |
+| Non-vote TPS | 536.01 |
+| Avg slot time | 0.2150 s |
+| Slot | 479,538,261 |
+| Block height | 457,546,307 |
 
 ### Epoch
 
-- Epoch 1109 — 44.93% complete (194,078/432,000 slots)
-- Slots remaining: 237,922
-- Total transactions (all-time): 570,400,620,846
+- Epoch 1110 — 4.23% complete (18,259/432,000 slots)
+- Slots remaining: 413,741
+- Total transactions (all-time): 570,487,111,776
 
 ## Validators
 
 | Metric | Value |
 |---|---|
-| Active validators | 637 |
-| Delinquent validators | 37 |
-| Total active stake | 412,609,028 SOL |
-| Delinquent stake | 186,447 SOL (0.05%) |
-| Avg commission | 13.38% |
+| Active validators | 636 |
+| Delinquent validators | 39 |
+| Total active stake | 413,489,671 SOL |
+| Delinquent stake | 216,421 SOL (0.05%) |
+| Avg commission | 13.56% |
 | Nakamoto coefficient | 18 (validators controlling >33% of active stake) |
 
 ### Top 20 Validators by Stake
 
 | Rank | Vote Account (prefix) | Stake (SOL) | Stake % | Commission |
 |---|---|---|---|---|
-| 1 | he1iusun… | 16,257,790 | 3.94% | 0% |
-| 2 | CcaHc2L4… | 16,202,296 | 3.93% | 7% |
-| 3 | 3N7s9zXM… | 11,349,123 | 2.75% | 0% |
-| 4 | 51JBzSTU… | 10,218,770 | 2.48% | 10% |
-| 5 | 8GbwASqd… | 10,157,192 | 2.46% | 0% |
-| 6 | 26pV97Ce… | 9,023,233 | 2.19% | 7% |
-| 7 | CatzoSMU… | 8,889,433 | 2.15% | 5% |
-| 8 | 9QU2QSxh… | 7,941,890 | 1.92% | 7% |
-| 9 | DumiCKHV… | 7,033,699 | 1.70% | 0% |
-| 10 | DdCNGDpP… | 6,421,685 | 1.56% | 5% |
-| 11 | GHViLgbr… | 6,071,528 | 1.47% | 10% |
+| 1 | he1iusun… | 16,329,808 | 3.95% | 0% |
+| 2 | CcaHc2L4… | 16,203,185 | 3.92% | 7% |
+| 3 | 3N7s9zXM… | 11,479,219 | 2.77% | 0% |
+| 4 | 51JBzSTU… | 10,197,784 | 2.46% | 10% |
+| 5 | 8GbwASqd… | 10,103,111 | 2.44% | 0% |
+| 6 | 26pV97Ce… | 8,931,992 | 2.16% | 7% |
+| 7 | CatzoSMU… | 8,901,117 | 2.15% | 5% |
+| 8 | 9QU2QSxh… | 7,947,829 | 1.92% | 7% |
+| 9 | DumiCKHV… | 7,006,837 | 1.69% | 0% |
+| 10 | DdCNGDpP… | 6,438,151 | 1.56% | 5% |
+| 11 | GHViLgbr… | 6,097,317 | 1.47% | 10% |
 | 12 | HZKopZYv… | 4,477,330 | 1.08% | 100% |
-| 13 | 2tucttro… | 4,428,171 | 1.07% | 5% |
-| 14 | HimWQUK6… | 4,350,550 | 1.05% | 8% |
-| 15 | CvSb7wdQ… | 4,297,471 | 1.04% | 5% |
-| 16 | FKsC411d… | 4,236,871 | 1.03% | 7% |
-| 17 | 3ZYJxzCe… | 4,078,388 | 0.99% | 100% |
-| 18 | AZoCYB4V… | 4,040,843 | 0.98% | 100% |
-| 19 | EcEowA4G… | 4,039,464 | 0.98% | 100% |
-| 20 | HkFuE9NJ… | 3,971,041 | 0.96% | 100% |
+| 13 | 2tucttro… | 4,434,009 | 1.07% | 5% |
+| 14 | HimWQUK6… | 4,351,487 | 1.05% | 8% |
+| 15 | CvSb7wdQ… | 4,298,608 | 1.04% | 5% |
+| 16 | FKsC411d… | 4,231,236 | 1.02% | 7% |
+| 17 | 3ZYJxzCe… | 4,098,713 | 0.99% | 100% |
+| 18 | EcEowA4G… | 4,040,692 | 0.98% | 100% |
+| 19 | AZoCYB4V… | 4,032,997 | 0.97% | 100% |
+| 20 | HkFuE9NJ… | 3,972,799 | 0.96% | 100% |
 
 ## Economics
 
 | Metric | Value |
 |---|---|
-| SOL price | $59.58 (-0.29% 24h) |
-| TVL | $4,150,596,536.30 (+1.01% 24h) |
-| DEX volume 24h | $1,211,550,350.04 (-15.68%) |
-| Stablecoin supply | $13,185,278,097.59 |
+| SOL price | $61.73 (+2.90% 24h) |
+| TVL | $4,361,106,195.39 (+0.63% 24h) |
+| DEX volume 24h | $1,036,986,871.04 (-27.83%) |
+| Stablecoin supply | $13,086,726,532.02 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 593,866,179 SOL
-- Non-circulating: 45,086,428 SOL
+- Circulating: 593,921,188 SOL
+- Non-circulating: 45,092,080 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $4,150,596,536.30 | $1,211,550,350.04 | $13,185,278,097.59 |
-| Ethereum | $31,965,333,514.15 | $1,477,055,908.46 | $128,702,060,150.81 |
-| Base | $3,657,844,024.27 | $888,492,402.72 | $4,853,254,952.98 |
-| Tron | $3,792,991,776.39 | $55,972,957 | $92,620,328,845.49 |
-| Arbitrum | $1,044,543,100.49 | $111,269,741.45 | $3,591,587,510.71 |
+| Solana | $4,361,106,195.39 | $1,036,986,871.04 | $13,086,726,532.02 |
+| Ethereum | $32,891,932,146.26 | $1,477,055,908.46 | $129,160,060,956.96 |
+| Base | $3,794,322,261.71 | $888,492,402.72 | $4,856,271,307.08 |
+| Tron | $3,843,763,048.27 | $55,972,957 | $92,659,526,282.97 |
+| Arbitrum | $1,085,631,508.80 | $111,269,741.45 | $3,594,770,445.77 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 274.54 | 1,033.90 | 9th |
-| Slot time (s) | 0.21 | 0.22 | 14th |
-| TVL (USD) | 4,150,596,536.30 | 5,865,963,532.74 | 2th |
-| SOL price (USD) | 59.58 | 101.70 | 2th |
-| DEX volume 24h (USD) | 1,211,550,350.04 | 2,094,153,107.22 | 7th |
+| Avg TPS | 536.01 | 1,032.14 | 40th |
+| Slot time (s) | 0.21 | 0.22 | 37th |
+| TVL (USD) | 4,361,106,195.39 | 5,865,461,212.76 | 3th |
+| SOL price (USD) | 61.73 | 101.71 | 3th |
+| DEX volume 24h (USD) | 1,036,986,871.04 | 2,071,067,618.15 | 5th |
 
 ## Ecosystem / Development News
 
 Recently updated SIMD proposals (solana-foundation/simd):
 
 - #759 SIMD-0759: Typed Transaction Signers (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/759)
+- #727 Amend SIMD-0326: define BLS signer indices (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/727)
 - #674 SIMD-0674: Validator Location Registration (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/674)
-- #760 Experimental Quantum Vault Documentation (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/760)
 - #568 SIMD-0568: Deprecate Precompiles (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/568)
 - #503 SIMD-0503: Static Sysvars (labels: stale) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/503)
 - #747 SIMD: check full 4-byte LE u32 discriminant in Loader v3 CPI allowlist (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/issues/747)
