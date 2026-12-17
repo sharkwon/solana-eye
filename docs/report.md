@@ -1,51 +1,51 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2026-12-17T16:33:18Z UTC — refresh every 60 min_
+_Auto-generated at 2026-12-17T21:12:45Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
-- 🔵 Validators Delinquent: 45 validators delinquent (0.04% of stake)
-- 🔵 SOL Price 24h Change Pct: SOL price surged 7.3% in 24h
+- 🔵 Validators Delinquent: 44 validators delinquent (0.01% of stake)
+- 🔵 SOL Price 24h Change Pct: SOL price surged 7.6% in 24h
 - 🔵 DEX Volume 24h Change Pct: DEX volume surged 6.3% in 24h
 
 ## ❤️ Solana Health Score
 
-77.4/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+76.2/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
 | price_trend | 100.0 |
 | slot_time | 100.0 |
-| tps | 31.9 |
+| tps | 27.2 |
 | tvl_trend | 56.8 |
-| validators | 99.2 |
+| validators | 99.8 |
 
 ## Network Performance
 
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 478.74 |
-| Peak TPS | 614.11 |
-| Non-vote TPS | 478.74 |
-| Avg slot time | 0.2160 s |
-| Slot | 482,673,674 |
-| Block height | 460,675,614 |
+| Avg TPS (10 samples) | 408.14 |
+| Peak TPS | 480.68 |
+| Non-vote TPS | 408.14 |
+| Avg slot time | 0.2170 s |
+| Slot | 482,751,368 |
+| Block height | 460,753,202 |
 
 ### Epoch
 
-- Epoch 1117 — 30.02% complete (129,674/432,000 slots)
-- Slots remaining: 302,326
-- Total transactions (all-time): 571,634,818,904
+- Epoch 1117 — 48.00% complete (207,368/432,000 slots)
+- Slots remaining: 224,632
+- Total transactions (all-time): 571,674,000,612
 
 ## Validators
 
 | Metric | Value |
 |---|---|
-| Active validators | 638 |
-| Delinquent validators | 45 |
-| Total active stake | 412,983,033 SOL |
-| Delinquent stake | 150,553 SOL (0.04%) |
-| Avg commission | 13.55% |
+| Active validators | 639 |
+| Delinquent validators | 44 |
+| Total active stake | 413,083,380 SOL |
+| Delinquent stake | 50,206 SOL (0.01%) |
+| Avg commission | 13.54% |
 | Nakamoto coefficient | 18 (validators controlling >33% of active stake) |
 
 ### Top 20 Validators by Stake
@@ -77,46 +77,46 @@ _Auto-generated at 2026-12-17T16:33:18Z UTC — refresh every 60 min_
 
 | Metric | Value |
 |---|---|
-| SOL price | $57.30 (+7.29% 24h) |
-| TVL | $4,020,613,064.96 (+0.68% 24h) |
+| SOL price | $57.92 (+7.63% 24h) |
+| TVL | $4,030,742,309.55 (+0.68% 24h) |
 | DEX volume 24h | $1,135,754,118.76 (+6.26%) |
-| Stablecoin supply | $12,742,924,513.37 |
+| Stablecoin supply | $12,774,236,538.25 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 595,652,510 SOL
-- Non-circulating: 43,782,925 SOL
+- Circulating: 595,652,378 SOL
+- Non-circulating: 43,782,926 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $4,020,613,064.96 | $1,135,754,118.76 | $12,742,924,513.37 |
-| Ethereum | $31,938,405,939.05 | $1,679,015,177.14 | $130,297,108,120.40 |
-| Base | $3,818,954,269.01 | $1,035,541,018.61 | $5,046,368,843.74 |
-| Tron | $3,911,313,568.08 | $99,680,890 | $91,921,201,418.30 |
-| Arbitrum | $1,050,970,210.58 | $145,986,259.69 | $3,354,075,933.44 |
+| Solana | $4,030,742,309.55 | $1,135,754,118.76 | $12,774,236,538.25 |
+| Ethereum | $32,232,868,784.97 | $1,679,015,177.14 | $130,539,595,009.48 |
+| Base | $3,871,730,173.43 | $1,035,541,018.61 | $5,067,459,835.87 |
+| Tron | $3,930,209,407.31 | $99,680,890 | $91,935,534,825.61 |
+| Arbitrum | $1,062,119,689.96 | $145,986,259.69 | $3,349,499,510.65 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 478.74 | 570.81 | 43th |
-| Slot time (s) | 0.22 | 0.22 | 56th |
-| TVL (USD) | 4,020,613,064.96 | 5,848,766,519.16 | 3th |
-| SOL price (USD) | 57.30 | 102.25 | 3th |
-| DEX volume 24h (USD) | 1,135,754,118.76 | 1,954,367,985.50 | 10th |
+| Avg TPS | 408.14 | 568.34 | 33th |
+| Slot time (s) | 0.22 | 0.22 | 64th |
+| TVL (USD) | 4,030,742,309.55 | 5,826,738,140.86 | 3th |
+| SOL price (USD) | 57.92 | 102.22 | 5th |
+| DEX volume 24h (USD) | 1,135,754,118.76 | 1,934,977,870.51 | 10th |
 
 ## Ecosystem / Development News
 
 Recently updated SIMD proposals (solana-foundation/simd):
 
+- #674 SIMD-0674: Validator Location Registration (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/674)
 - #773 PQ Derivation Path working group (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/issues/773)
 - #772 SIMD 0772: Post Quantum Consensus Safety (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/772)
 - #768 Amend SIMD-0676 to omit historical vote and root slots (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/768)
-- #674 SIMD-0674: Validator Location Registration (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/674)
 - #630 SIMD-0630: FLH Slot Time Compensation (labels: stale) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/630)
 - #767 amend 558: support multiple leaders (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/767)
 - #723 SIMD-0723: Remove Durable Nonces (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/723)
