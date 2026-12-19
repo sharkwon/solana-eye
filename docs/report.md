@@ -1,21 +1,20 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2026-12-19T14:08:59Z UTC — refresh every 60 min_
+_Auto-generated at 2026-12-19T18:24:45Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
 - 🔵 Validators Delinquent: 48 validators delinquent (0.1% of stake)
-- 🔵 SOL Price 24h Change Pct: SOL price surged 10.0% in 24h
 
 ## ❤️ Solana Health Score
 
-72.8/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+74.1/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
-| price_trend | 100.0 |
+| price_trend | 82.8 |
 | slot_time | 100.0 |
-| tps | 16.0 |
-| tvl_trend | 56.7 |
+| tps | 26.5 |
+| tvl_trend | 56.6 |
 | validators | 98.0 |
 
 ## Network Performance
@@ -23,18 +22,18 @@ _Auto-generated at 2026-12-19T14:08:59Z UTC — refresh every 60 min_
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 239.94 |
-| Peak TPS | 262.21 |
-| Non-vote TPS | 239.94 |
-| Avg slot time | 0.2160 s |
-| Slot | 483,429,649 |
-| Block height | 461,431,333 |
+| Avg TPS (10 samples) | 397.89 |
+| Peak TPS | 461.99 |
+| Non-vote TPS | 397.89 |
+| Avg slot time | 0.2180 s |
+| Slot | 483,500,551 |
+| Block height | 461,502,235 |
 
 ### Epoch
 
-- Epoch 1119 — 5.01% complete (21,649/432,000 slots)
-- Slots remaining: 410,351
-- Total transactions (all-time): 571,915,398,727
+- Epoch 1119 — 21.42% complete (92,551/432,000 slots)
+- Slots remaining: 339,449
+- Total transactions (all-time): 571,938,991,302
 
 ## Validators
 
@@ -76,37 +75,37 @@ _Auto-generated at 2026-12-19T14:08:59Z UTC — refresh every 60 min_
 
 | Metric | Value |
 |---|---|
-| SOL price | $60.22 (+9.99% 24h) |
-| TVL | $4,111,604,897.53 (+0.67% 24h) |
+| SOL price | $59.47 (+3.28% 24h) |
+| TVL | $4,107,278,250.27 (+0.66% 24h) |
 | DEX volume 24h | $1,014,526,170.67 (-4.94%) |
-| Stablecoin supply | $12,605,543,011.24 |
+| Stablecoin supply | $12,627,814,756.87 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 595,758,464 SOL
-- Non-circulating: 43,797,761 SOL
+- Circulating: 595,758,398 SOL
+- Non-circulating: 43,797,763 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $4,111,604,897.53 | $1,014,526,170.67 | $12,605,543,011.24 |
-| Ethereum | $33,132,986,409.48 | $1,161,164,562.39 | $130,638,181,932.66 |
-| Base | $3,978,889,963.51 | $944,573,233.04 | $5,137,795,287.73 |
-| Tron | $3,982,457,265.45 | $50,220,154 | $90,897,696,278.06 |
-| Arbitrum | $1,093,992,440.32 | $127,091,952.37 | $3,221,744,410.94 |
+| Solana | $4,107,278,250.27 | $1,014,526,170.67 | $12,627,814,756.87 |
+| Ethereum | $33,132,233,999.37 | $1,161,164,562.39 | $130,768,883,313.81 |
+| Base | $3,987,864,262.82 | $944,573,233.04 | $5,138,936,472.57 |
+| Tron | $3,996,170,794.37 | $50,220,154 | $90,902,176,557.06 |
+| Arbitrum | $1,110,261,648.66 | $127,091,952.37 | $3,235,764,177.47 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 239.94 | 522.61 | 6th |
-| Slot time (s) | 0.22 | 0.22 | 57th |
-| TVL (USD) | 4,111,604,897.53 | 5,758,003,976.26 | 8th |
-| SOL price (USD) | 60.22 | 101.50 | 9th |
-| DEX volume 24h (USD) | 1,014,526,170.67 | 1,884,688,072.35 | 7th |
+| Avg TPS | 397.89 | 521.42 | 33th |
+| Slot time (s) | 0.22 | 0.22 | 71th |
+| TVL (USD) | 4,107,278,250.27 | 5,757,877,174.42 | 8th |
+| SOL price (USD) | 59.47 | 101.41 | 8th |
+| DEX volume 24h (USD) | 1,014,526,170.67 | 1,881,110,224.90 | 7th |
 
 ## Ecosystem / Development News
 
