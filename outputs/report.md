@@ -1,20 +1,20 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2026-12-19T18:24:45Z UTC — refresh every 60 min_
+_Auto-generated at 2026-12-19T22:07:17Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
 - 🔵 Validators Delinquent: 48 validators delinquent (0.1% of stake)
 
 ## ❤️ Solana Health Score
 
-74.1/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+74.2/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
 | price_trend | 82.8 |
 | slot_time | 100.0 |
-| tps | 26.5 |
-| tvl_trend | 56.6 |
+| tps | 26.7 |
+| tvl_trend | 56.7 |
 | validators | 98.0 |
 
 ## Network Performance
@@ -22,18 +22,18 @@ _Auto-generated at 2026-12-19T18:24:45Z UTC — refresh every 60 min_
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 397.89 |
-| Peak TPS | 461.99 |
-| Non-vote TPS | 397.89 |
-| Avg slot time | 0.2180 s |
-| Slot | 483,500,551 |
-| Block height | 461,502,235 |
+| Avg TPS (10 samples) | 400.98 |
+| Peak TPS | 510.01 |
+| Non-vote TPS | 400.98 |
+| Avg slot time | 0.2170 s |
+| Slot | 483,562,243 |
+| Block height | 461,563,901 |
 
 ### Epoch
 
-- Epoch 1119 — 21.42% complete (92,551/432,000 slots)
-- Slots remaining: 339,449
-- Total transactions (all-time): 571,938,991,302
+- Epoch 1119 — 35.70% complete (154,242/432,000 slots)
+- Slots remaining: 277,758
+- Total transactions (all-time): 571,961,889,304
 
 ## Validators
 
@@ -75,47 +75,47 @@ _Auto-generated at 2026-12-19T18:24:45Z UTC — refresh every 60 min_
 
 | Metric | Value |
 |---|---|
-| SOL price | $59.47 (+3.28% 24h) |
-| TVL | $4,107,278,250.27 (+0.66% 24h) |
+| SOL price | $60.21 (+3.28% 24h) |
+| TVL | $4,090,337,992.94 (+0.67% 24h) |
 | DEX volume 24h | $1,014,526,170.67 (-4.94%) |
-| Stablecoin supply | $12,627,814,756.87 |
+| Stablecoin supply | $12,622,163,720.68 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 595,758,398 SOL
+- Circulating: 595,758,335 SOL
 - Non-circulating: 43,797,763 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $4,107,278,250.27 | $1,014,526,170.67 | $12,627,814,756.87 |
-| Ethereum | $33,132,233,999.37 | $1,161,164,562.39 | $130,768,883,313.81 |
-| Base | $3,987,864,262.82 | $944,573,233.04 | $5,138,936,472.57 |
-| Tron | $3,996,170,794.37 | $50,220,154 | $90,902,176,557.06 |
-| Arbitrum | $1,110,261,648.66 | $127,091,952.37 | $3,235,764,177.47 |
+| Solana | $4,090,337,992.94 | $1,014,526,170.67 | $12,622,163,720.68 |
+| Ethereum | $32,957,080,983.72 | $1,161,164,562.39 | $130,744,167,024.18 |
+| Base | $3,968,436,029.04 | $944,573,233.04 | $5,134,329,977.84 |
+| Tron | $3,993,568,492.45 | $50,220,154 | $90,901,119,619.29 |
+| Arbitrum | $1,105,287,309.08 | $127,091,952.37 | $3,239,400,370.18 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 397.89 | 521.42 | 33th |
-| Slot time (s) | 0.22 | 0.22 | 71th |
-| TVL (USD) | 4,107,278,250.27 | 5,757,877,174.42 | 8th |
-| SOL price (USD) | 59.47 | 101.41 | 8th |
+| Avg TPS | 400.98 | 518.21 | 34th |
+| Slot time (s) | 0.22 | 0.22 | 66th |
+| TVL (USD) | 4,090,337,992.94 | 5,756,740,678.76 | 7th |
+| SOL price (USD) | 60.21 | 101.40 | 9th |
 | DEX volume 24h (USD) | 1,014,526,170.67 | 1,881,110,224.90 | 7th |
 
 ## Ecosystem / Development News
 
 Recently updated SIMD proposals (solana-foundation/simd):
 
+- #772 SIMD 0772: Post Quantum Consensus Safety (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/772)
 - #780 Request Access (Level [X]) for [Username] (labels: access) — [link](https://github.com/solana-foundation/solana-improvement-documents/issues/780)
 - #779 Bump the npm_and_yarn group across 1 directory with 5 updates (labels: dependencies, javascript) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/779)
 - #778 Revert "SIMD-0759: Typed Transaction Signers (#759)" (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/778)
 - #674 SIMD-0674: Validator Location Registration (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/674)
-- #772 SIMD 0772: Post Quantum Consensus Safety (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/772)
 - #777 Correct the SIMD-0558 leader lookup reference in SIMD-0676 (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/777)
 - #768 Amend SIMD-0676 to omit historical vote and root slots (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/768)
 - #773 PQ Derivation Path working group (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/issues/773)
