@@ -1,21 +1,20 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2026-12-20T21:36:05Z UTC — refresh every 60 min_
+_Auto-generated at 2026-12-21T01:16:15Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
 - 🔵 Validators Delinquent: 46 validators delinquent (0.06% of stake)
-- 🔵 DEX Volume 24h Change Pct: DEX volume dropped 15.7% in 24h
 
 ## ❤️ Solana Health Score
 
-69.8/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+68.2/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
-| price_trend | 47.7 |
+| price_trend | 25.6 |
 | slot_time | 100.0 |
-| tps | 22.0 |
-| tvl_trend | 56.7 |
+| tps | 23.8 |
+| tvl_trend | 55.4 |
 | validators | 98.8 |
 
 ## Network Performance
@@ -23,18 +22,18 @@ _Auto-generated at 2026-12-20T21:36:05Z UTC — refresh every 60 min_
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 330.00 |
-| Peak TPS | 414.06 |
-| Non-vote TPS | 330.00 |
-| Avg slot time | 0.2170 s |
-| Slot | 483,953,041 |
-| Block height | 461,954,618 |
+| Avg TPS (10 samples) | 357.34 |
+| Peak TPS | 424.34 |
+| Non-vote TPS | 357.34 |
+| Avg slot time | 0.2150 s |
+| Slot | 484,014,163 |
+| Block height | 462,015,730 |
 
 ### Epoch
 
-- Epoch 1120 — 26.17% complete (113,041/432,000 slots)
-- Slots remaining: 318,959
-- Total transactions (all-time): 572,078,756,006
+- Epoch 1120 — 40.32% complete (174,162/432,000 slots)
+- Slots remaining: 257,838
+- Total transactions (all-time): 572,098,973,137
 
 ## Validators
 
@@ -76,50 +75,50 @@ _Auto-generated at 2026-12-20T21:36:05Z UTC — refresh every 60 min_
 
 | Metric | Value |
 |---|---|
-| SOL price | $60.02 (-0.23% 24h) |
-| TVL | $4,090,712,415.35 (+0.67% 24h) |
-| DEX volume 24h | $855,186,004.72 (-15.71%) |
-| Stablecoin supply | $12,472,459,735.17 |
+| SOL price | $58.74 (-2.44% 24h) |
+| TVL | $4,056,399,231.89 (+0.54% 24h) |
+| DEX volume 24h | $859,493,847.51 (+0.50%) |
+| Stablecoin supply | $12,499,369,347.18 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 595,913,302 SOL
-- Non-circulating: 43,703,315 SOL
+- Circulating: 595,913,246 SOL
+- Non-circulating: 43,703,316 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $4,090,712,415.35 | $855,186,004.72 | $12,472,459,735.17 |
-| Ethereum | $33,060,744,561.24 | $886,121,117.26 | $130,966,118,880.62 |
-| Base | $3,974,112,047.15 | $954,331,754.36 | $5,139,273,295.67 |
-| Tron | $3,992,336,536.67 | $33,557,955 | $90,911,122,432.37 |
-| Arbitrum | $1,101,706,986.94 | $127,641,370.19 | $3,242,996,606.49 |
+| Solana | $4,056,399,231.89 | $859,493,847.51 | $12,499,369,347.18 |
+| Ethereum | $32,804,654,893.54 | $799,409,799.29 | $130,951,564,454.53 |
+| Base | $3,921,208,498.65 | $898,718,461.41 | $5,140,495,336.78 |
+| Tron | $3,972,956,258.58 | $33,486,892 | $90,904,558,004.50 |
+| Arbitrum | $1,096,108,409.76 | $96,925,026.84 | $3,239,702,686.72 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 330.00 | 502.46 | 22th |
-| Slot time (s) | 0.22 | 0.22 | 68th |
-| TVL (USD) | 4,090,712,415.35 | 5,739,384,432.48 | 8th |
-| SOL price (USD) | 60.02 | 101.00 | 10th |
-| DEX volume 24h (USD) | 855,186,004.72 | 1,852,604,853.50 | 3th |
+| Avg TPS | 357.34 | 500.36 | 29th |
+| Slot time (s) | 0.21 | 0.22 | 45th |
+| TVL (USD) | 4,056,399,231.89 | 5,736,153,014.46 | 7th |
+| SOL price (USD) | 58.74 | 100.94 | 7th |
+| DEX volume 24h (USD) | 859,493,847.51 | 1,850,796,407.02 | 3th |
 
 ## Ecosystem / Development News
 
 Recently updated SIMD proposals (solana-foundation/simd):
 
-- #784 SIMD-0784: Increase TxV1/TxV2 Size Limit to 12288 Bytes (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/784)
-- #782 SIMD-0782: Q-Day Cutover and Two-Stage Recovery Verify (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/782)
 - #781 SIMD-0781: PQ Witness Separation and Byte-Weighted Fees (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/781)
-- #783 Increase TxV1/TxV2 maximum serialized transaction size to 12,288 bytes (12 KiB) (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/issues/783)
+- #784 SIMD-0784: Increase TxV1/TxV2 Size Limit to 12288 Bytes (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/784)
 - #772 SIMD 0772: Post Quantum Consensus Safety (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/772)
+- #778 Revert "SIMD-0759: Typed Transaction Signers (#759)" (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/778)
+- #782 SIMD-0782: Q-Day Cutover and Two-Stage Recovery Verify (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/782)
+- #783 Increase TxV1/TxV2 maximum serialized transaction size to 12,288 bytes (12 KiB) (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/issues/783)
 - #780 Request Access (Level [X]) for [Username] (labels: access) — [link](https://github.com/solana-foundation/solana-improvement-documents/issues/780)
 - #779 Bump the npm_and_yarn group across 1 directory with 5 updates (labels: dependencies, javascript) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/779)
-- #778 Revert "SIMD-0759: Typed Transaction Signers (#759)" (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/778)
 
 ## Upgrade Radar
 
