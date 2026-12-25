@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T22:52:48Z",
-  "generated_at_ts": 1798152768,
+  "generated_at": "2026-12-25T03:05:22Z",
+  "generated_at_ts": 1798167922,
   "config": {
     "refresh_interval_min": 60,
     "rpc_url": "https://api.mainnet-beta.solana.com"
@@ -9,38 +9,38 @@
   "network": {
     "health": "ok",
     "tps": {
-      "avg": 580.209,
-      "max": 740.018,
+      "avg": 282.944,
+      "max": 349.054,
       "samples": 10
     },
     "non_vote_tps": {
-      "avg": 580.208
+      "avg": 282.944
     },
     "slot_time_sec": {
-      "avg": 0.218
+      "avg": 0.215
     },
     "epoch": {
       "number": 1124,
-      "slot_index": 2543,
+      "slot_index": 72611,
       "slots_in_epoch": 432000,
-      "progress_pct": 0.59,
-      "slots_remaining": 429457,
-      "transaction_count": 572678608851
+      "progress_pct": 16.81,
+      "slots_remaining": 359389,
+      "transaction_count": 572703931792
     },
-    "slot": 485570543,
-    "block_height": 463571116,
+    "slot": 485640611,
+    "block_height": 463641097,
     "supply": {
-      "circulating_sol": 596582623.1,
-      "non_circulating_sol": 43275201.9
+      "circulating_sol": 596582431.3,
+      "non_circulating_sol": 43275323.4
     }
   },
   "validators": {
-    "active_count": 641,
-    "delinquent_count": 49,
-    "active_stake_sol": 415523870.1,
-    "delinquent_stake_sol": 1083045.7,
-    "delinquent_stake_pct": 0.26,
-    "avg_commission_pct": 14.110764430577223,
+    "active_count": 642,
+    "delinquent_count": 48,
+    "active_stake_sol": 416540288.7,
+    "delinquent_stake_sol": 66627.0,
+    "delinquent_stake_pct": 0.02,
+    "avg_commission_pct": 14.088785046728972,
     "nakamoto_coefficient": 17,
     "stake_distribution_pct": [
       4.129,
@@ -68,7 +68,7 @@
         "stake_sol": 17203129.0,
         "stake_pct": 4.13,
         "commission_pct": 7,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
@@ -76,7 +76,7 @@
         "stake_sol": 16288387.0,
         "stake_pct": 3.91,
         "commission_pct": 0,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
@@ -84,7 +84,7 @@
         "stake_sol": 11112926.0,
         "stake_pct": 2.67,
         "commission_pct": 0,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
@@ -92,7 +92,7 @@
         "stake_sol": 10463897.0,
         "stake_pct": 2.51,
         "commission_pct": 10,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
@@ -100,7 +100,7 @@
         "stake_sol": 9881856.0,
         "stake_pct": 2.37,
         "commission_pct": 0,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
@@ -108,7 +108,7 @@
         "stake_sol": 9248954.0,
         "stake_pct": 2.22,
         "commission_pct": 7,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
@@ -116,7 +116,7 @@
         "stake_sol": 8931338.0,
         "stake_pct": 2.14,
         "commission_pct": 5,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
@@ -124,7 +124,7 @@
         "stake_sol": 8139604.0,
         "stake_pct": 1.95,
         "commission_pct": 7,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
@@ -132,7 +132,7 @@
         "stake_sol": 6950743.0,
         "stake_pct": 1.67,
         "commission_pct": 0,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
@@ -140,7 +140,7 @@
         "stake_sol": 6587477.0,
         "stake_pct": 1.58,
         "commission_pct": 5,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "GHViLgbrJdZDPb6sphRbeuPNM9cmjsFuGWzrTF1sKF5n",
@@ -148,7 +148,7 @@
         "stake_sol": 6288772.0,
         "stake_pct": 1.51,
         "commission_pct": 10,
-        "last_vote_slot": 485570536
+        "last_vote_slot": 485640606
       },
       {
         "pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
@@ -156,7 +156,7 @@
         "stake_sol": 5518689.0,
         "stake_pct": 1.32,
         "commission_pct": 5,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "2tucttroqFNXsrYeMBQ8LfzKNfgwT2rHBzAF6RzbbHEp",
@@ -164,7 +164,7 @@
         "stake_sol": 4695702.0,
         "stake_pct": 1.13,
         "commission_pct": 5,
-        "last_vote_slot": 485570536
+        "last_vote_slot": 485640606
       },
       {
         "pubkey": "HZKopZYvv8v6un2H6KUNVQCnK5zM9emKKezvqhTBSpEc",
@@ -172,7 +172,7 @@
         "stake_sol": 4477330.0,
         "stake_pct": 1.07,
         "commission_pct": 100,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "HimWQUK61d9wxhw7EYu9jUje7xQiDs4jKexaTSvuCmXE",
@@ -180,7 +180,7 @@
         "stake_sol": 4369989.0,
         "stake_pct": 1.05,
         "commission_pct": 8,
-        "last_vote_slot": 485570536
+        "last_vote_slot": 485640607
       },
       {
         "pubkey": "FKsC411dik9ktS6xPADxs4Fk2SCENvAiuccQHLAPndvk",
@@ -188,7 +188,7 @@
         "stake_sol": 4225946.0,
         "stake_pct": 1.01,
         "commission_pct": 7,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "3ZYJxzCeweSoh2Jj7oCgencFs9y27iKmXJeqYapje1cj",
@@ -196,7 +196,7 @@
         "stake_sol": 4066942.0,
         "stake_pct": 0.98,
         "commission_pct": 100,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "EcEowA4GKDsdVBF9PNAZa6c9M4WgYG8y4GnpZSUaqioS",
@@ -204,7 +204,7 @@
         "stake_sol": 4027631.0,
         "stake_pct": 0.97,
         "commission_pct": 100,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "AZoCYB4VgoM9DR9f1ZFcBn8xPSbtbqoxZnKJR7tkvEoX",
@@ -212,7 +212,7 @@
         "stake_sol": 4008726.0,
         "stake_pct": 0.96,
         "commission_pct": 100,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       },
       {
         "pubkey": "G9x1mqewTeVnXLmv3FamYD5tq1AdS395RHH3MLQPj6TY",
@@ -220,7 +220,7 @@
         "stake_sol": 3996471.0,
         "stake_pct": 0.96,
         "commission_pct": 100,
-        "last_vote_slot": 485570543
+        "last_vote_slot": 485640613
       }
     ]
   },
@@ -234,13 +234,13 @@
     "method": "sampled block meta.fee (estimates)"
   },
   "economics": {
-    "sol_price_usd": 60.77,
-    "sol_price_24h_change_pct": 3.433898143300318,
-    "tvl_usd": 4075235400.072218,
-    "tvl_24h_change_pct": 0.67,
-    "dex_volume_24h_usd": 1244080667.71,
-    "dex_volume_24h_change_pct": -14.1,
-    "stablecoin_supply_usd": 12524843713.029491
+    "sol_price_usd": 61.24,
+    "sol_price_24h_change_pct": 3.768638540839124,
+    "tvl_usd": 4121960887.767806,
+    "tvl_24h_change_pct": 1.94,
+    "dex_volume_24h_usd": 1385873471.1,
+    "dex_volume_24h_change_pct": 11.4,
+    "stablecoin_supply_usd": 12551023943.934135
   },
   "ecosystem_growth": {
     "daily_active_addresses": {
@@ -396,15 +396,15 @@
     "available": true
   },
   "health_score": {
-    "score": 77.0,
+    "score": 73.9,
     "grade": "fair",
     "components": {
       "network_status": 100,
-      "price_trend": 84.3,
+      "price_trend": 87.7,
       "slot_time": 100.0,
-      "tps": 38.7,
-      "tvl_trend": 56.7,
-      "validators": 94.8
+      "tps": 18.9,
+      "tvl_trend": 69.4,
+      "validators": 99.6
     }
   },
   "comparison": {
@@ -416,630 +416,111 @@
       "Arbitrum"
     ],
     "tvl": {
-      "Solana": 4075235400.072218,
-      "Ethereum": 33041397980.643585,
-      "Base": 4127723797.778954,
-      "Tron": 4013438919.7723427,
-      "Arbitrum": 1091633401.7691865
+      "Solana": 4121960887.767806,
+      "Ethereum": 33414319951.023006,
+      "Base": 4186756310.1253033,
+      "Tron": 4025490489.2595677,
+      "Arbitrum": 1101435115.0130079
     },
     "dex": {
       "Solana": {
-        "volume24h": 1244080667.71,
-        "change_1d_pct": -14.1
+        "volume24h": 1385873471.1,
+        "change_1d_pct": 11.4
       },
       "Ethereum": {
-        "volume24h": 990534142.8100001,
-        "change_1d_pct": -24.65
+        "volume24h": 1053547778.6199999,
+        "change_1d_pct": 6.36
       },
       "Base": {
-        "volume24h": 924727018.17,
-        "change_1d_pct": -13.34
+        "volume24h": 1106015726.01,
+        "change_1d_pct": 19.6
       },
       "Tron": {
-        "volume24h": 68419441,
-        "change_1d_pct": -22.43
+        "volume24h": 52321000,
+        "change_1d_pct": -23.53
       },
       "Arbitrum": {
-        "volume24h": 134305529.13,
-        "change_1d_pct": -22.64
+        "volume24h": 164246298.34,
+        "change_1d_pct": 22.29
       }
     },
     "stablecoins": {
-      "Solana": 12524843713.029491,
-      "Ethereum": 130524575693.13948,
-      "Base": 5221150560.397048,
-      "Tron": 90782671932.1767,
-      "Arbitrum": 3159147636.5925875
+      "Solana": 12551023943.934135,
+      "Ethereum": 130596676938.97778,
+      "Base": 5226816758.615135,
+      "Tron": 90789598709.5588,
+      "Arbitrum": 3158066279.561158
     }
   },
   "baselines": {
     "tps_avg": {
       "label": "Avg TPS",
-      "current": 580.21,
-      "median": 465.08,
+      "current": 282.94,
+      "median": 462.66,
       "min": 195.18,
       "max": 1602.92,
-      "percentile": 61.6,
+      "percentile": 14.3,
       "higher_is_better": true,
-      "samples": 336
+      "samples": 335
     },
     "slot_time_sec": {
       "label": "Slot time (s)",
-      "current": 0.22,
+      "current": 0.21,
       "median": 0.22,
       "min": 0.21,
       "max": 0.27,
-      "percentile": 78.0,
+      "percentile": 46.3,
       "higher_is_better": false,
-      "samples": 336
+      "samples": 335
     },
     "tvl_usd": {
       "label": "TVL (USD)",
-      "current": 4075235400.07,
-      "median": 5524529694.23,
+      "current": 4121960887.77,
+      "median": 5488771464.94,
       "min": 3809416199.53,
       "max": 6803987783.6,
-      "percentile": 10.7,
+      "percentile": 14.3,
       "higher_is_better": true,
-      "samples": 336
+      "samples": 335
     },
     "sol_price_usd": {
       "label": "SOL price (USD)",
-      "current": 60.77,
-      "median": 96.39,
+      "current": 61.24,
+      "median": 95.92,
       "min": 54.08,
       "max": 124.28,
-      "percentile": 15.7,
+      "percentile": 16.3,
       "higher_is_better": true,
-      "samples": 332
+      "samples": 331
     },
     "dex_volume_24h_usd": {
       "label": "DEX volume 24h (USD)",
-      "current": 1244080667.71,
-      "median": 1715654561.15,
+      "current": 1385873471.1,
+      "median": 1708158585.63,
       "min": 675930806.58,
       "max": 2800186102.63,
-      "percentile": 19.6,
+      "percentile": 28.4,
       "higher_is_better": true,
-      "samples": 336
+      "samples": 335
     }
   },
   "anomalies": [
     {
       "metric": "validators_delinquent",
       "severity": "info",
-      "message": "49 validators delinquent (0.26% of stake)",
-      "value": 0.26,
+      "message": "48 validators delinquent (0.02% of stake)",
+      "value": 0.02,
       "z": null
     },
     {
       "metric": "dex_volume_24h_change_pct",
       "severity": "info",
-      "message": "DEX volume dropped 14.1% in 24h",
-      "value": -14.1,
+      "message": "DEX volume surged 11.4% in 24h",
+      "value": 11.4,
       "z": null
     }
   ],
   "history": [
-    {
-      "ts": 1797646091,
-      "metrics": {
-        "tps": {
-          "avg": 362.244,
-          "max": 401.792,
-          "samples": 10
-        },
-        "non_vote_tps": {
-          "avg": 362.244
-        },
-        "slot_time_sec": {
-          "avg": 0.218
-        },
-        "epoch": {
-          "number": 1118,
-          "slot_index": 254246,
-          "slots_in_epoch": 432000,
-          "progress_pct": 58.85,
-          "slots_remaining": 177754,
-          "transaction_count": 571859330531
-        },
-        "block_height": 461231977,
-        "slot": 483230246,
-        "health": "ok",
-        "validators": {
-          "active_count": 640,
-          "delinquent_count": 44,
-          "active_stake_sol": 412950763.2,
-          "delinquent_stake_sol": 49734.2,
-          "delinquent_stake_pct": 0.01,
-          "avg_commission_pct": 13.6703125,
-          "nakamoto_coefficient": 18,
-          "stake_distribution_pct": [
-            4.006,
-            3.946,
-            2.675,
-            2.5,
-            2.418,
-            2.232,
-            2.16,
-            1.957,
-            1.679,
-            1.58,
-            1.503,
-            1.103,
-            1.084,
-            1.057,
-            1.022,
-            1.003,
-            0.981,
-            0.976
-          ],
-          "top_by_stake": [
-            {
-              "pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
-              "node": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
-              "stake_sol": 16545408.0,
-              "stake_pct": 4.01,
-              "commission_pct": 7,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
-              "node": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-              "stake_sol": 16296380.0,
-              "stake_pct": 3.95,
-              "commission_pct": 0,
-              "last_vote_slot": 483230242
-            },
-            {
-              "pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
-              "node": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-              "stake_sol": 11045708.0,
-              "stake_pct": 2.67,
-              "commission_pct": 0,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
-              "node": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-              "stake_sol": 10323790.0,
-              "stake_pct": 2.5,
-              "commission_pct": 10,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
-              "node": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-              "stake_sol": 9984767.0,
-              "stake_pct": 2.42,
-              "commission_pct": 0,
-              "last_vote_slot": 483230242
-            },
-            {
-              "pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
-              "node": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
-              "stake_sol": 9219285.0,
-              "stake_pct": 2.23,
-              "commission_pct": 7,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
-              "node": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-              "stake_sol": 8921892.0,
-              "stake_pct": 2.16,
-              "commission_pct": 5,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
-              "node": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-              "stake_sol": 8082196.0,
-              "stake_pct": 1.96,
-              "commission_pct": 7,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
-              "node": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-              "stake_sol": 6932650.0,
-              "stake_pct": 1.68,
-              "commission_pct": 0,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
-              "node": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-              "stake_sol": 6523885.0,
-              "stake_pct": 1.58,
-              "commission_pct": 5,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "GHViLgbrJdZDPb6sphRbeuPNM9cmjsFuGWzrTF1sKF5n",
-              "node": "5Cchr1XGEg7dbBXByV5NY2ad8jfxAM7HA3x8D56rq9Ux",
-              "stake_sol": 6207834.0,
-              "stake_pct": 1.5,
-              "commission_pct": 10,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "2tucttroqFNXsrYeMBQ8LfzKNfgwT2rHBzAF6RzbbHEp",
-              "node": "Fc6NNdS2j3EmrWbU6Uqt6wsKB5ef72NjaWfNxKYbULGD",
-              "stake_sol": 4555305.0,
-              "stake_pct": 1.1,
-              "commission_pct": 5,
-              "last_vote_slot": 483230239
-            },
-            {
-              "pubkey": "HZKopZYvv8v6un2H6KUNVQCnK5zM9emKKezvqhTBSpEc",
-              "node": "9jxgosAfHgHzwnxsHw4RAZYaLVokMbnYtmiZBreynGFP",
-              "stake_sol": 4477330.0,
-              "stake_pct": 1.08,
-              "commission_pct": 100,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "HimWQUK61d9wxhw7EYu9jUje7xQiDs4jKexaTSvuCmXE",
-              "node": "9rkJMARqK6VBkcxGfKBAwnA44gPAfGxPbPsfsggFNDSQ",
-              "stake_sol": 4366408.0,
-              "stake_pct": 1.06,
-              "commission_pct": 8,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "FKsC411dik9ktS6xPADxs4Fk2SCENvAiuccQHLAPndvk",
-              "node": "GnC339vkyXRm1jRX69dt9mapPPu2LbzXfSDoxc91qta6",
-              "stake_sol": 4222171.0,
-              "stake_pct": 1.02,
-              "commission_pct": 7,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
-              "node": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
-              "stake_sol": 4141519.0,
-              "stake_pct": 1.0,
-              "commission_pct": 5,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "3ZYJxzCeweSoh2Jj7oCgencFs9y27iKmXJeqYapje1cj",
-              "node": "EkvdKhULbMFqjKBKotAzGi3kwMvMpYNDKJXXQQmi6C1f",
-              "stake_sol": 4050563.0,
-              "stake_pct": 0.98,
-              "commission_pct": 100,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "EcEowA4GKDsdVBF9PNAZa6c9M4WgYG8y4GnpZSUaqioS",
-              "node": "5ZqveVffQPiUbkjBg4KD9kib1MKHLqiFno4ke9jSq9qk",
-              "stake_sol": 4030767.0,
-              "stake_pct": 0.98,
-              "commission_pct": 100,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "AZoCYB4VgoM9DR9f1ZFcBn8xPSbtbqoxZnKJR7tkvEoX",
-              "node": "FBKFWadXZJahGtFitAsBvbqh5968gLY7dMBBJUoUjeNi",
-              "stake_sol": 4018738.0,
-              "stake_pct": 0.97,
-              "commission_pct": 100,
-              "last_vote_slot": 483230246
-            },
-            {
-              "pubkey": "G9x1mqewTeVnXLmv3FamYD5tq1AdS395RHH3MLQPj6TY",
-              "node": "BtsmiEEvnSuUnKxqXj2PZRYpPJAc7C34mGz8gtJ1DAaH",
-              "stake_sol": 3994359.0,
-              "stake_pct": 0.97,
-              "commission_pct": 100,
-              "last_vote_slot": 483230246
-            }
-          ]
-        },
-        "supply": {
-          "circulating_sol": 595703341.3,
-          "non_circulating_sol": 43792221.0
-        },
-        "fees": {
-          "median_fee_lamports": null,
-          "median_fee_sol": null,
-          "sampled_blocks": 0,
-          "sampled_txs": 0,
-          "rev_est_per_block_sol": null,
-          "rev_est_24h_sol": null,
-          "method": "sampled block meta.fee (estimates)"
-        },
-        "economics": {
-          "sol_price_usd": 59.76,
-          "sol_price_24h_change_pct": 6.910535534455571,
-          "tvl_usd": 4039663524.0091896,
-          "tvl_24h_change_pct": 1.86,
-          "dex_volume_24h_usd": 1071506003.6699998,
-          "dex_volume_24h_change_pct": 0.4,
-          "stablecoin_supply_usd": 12620968461.030552
-        },
-        "status_page": {
-          "indicator": "none",
-          "description": "All Systems Operational",
-          "page_name": "Solana"
-        },
-        "simd": [
-          {
-            "number": 778,
-            "title": "Revert \"SIMD-0759: Typed Transaction Signers (#759)\"",
-            "state": "open",
-            "type": "PR",
-            "labels": [],
-            "updated_at": "2026-12-19T00:05:43Z",
-            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/778"
-          },
-          {
-            "number": 674,
-            "title": "SIMD-0674: Validator Location Registration",
-            "state": "open",
-            "type": "PR",
-            "labels": [],
-            "updated_at": "2026-12-18T22:28:26Z",
-            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/674"
-          },
-          {
-            "number": 772,
-            "title": "SIMD 0772: Post Quantum Consensus Safety",
-            "state": "open",
-            "type": "PR",
-            "labels": [],
-            "updated_at": "2026-12-18T20:52:19Z",
-            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/772"
-          },
-          {
-            "number": 777,
-            "title": "Correct the SIMD-0558 leader lookup reference in SIMD-0676",
-            "state": "open",
-            "type": "PR",
-            "labels": [],
-            "updated_at": "2026-12-18T18:23:54Z",
-            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/777"
-          },
-          {
-            "number": 768,
-            "title": "Amend SIMD-0676 to omit historical vote and root slots",
-            "state": "open",
-            "type": "PR",
-            "labels": [],
-            "updated_at": "2026-12-18T17:08:34Z",
-            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/768"
-          },
-          {
-            "number": 773,
-            "title": "PQ Derivation Path working group",
-            "state": "open",
-            "type": "issue",
-            "labels": [],
-            "updated_at": "2026-12-17T10:58:52Z",
-            "url": "https://github.com/solana-foundation/solana-improvement-documents/issues/773"
-          },
-          {
-            "number": 630,
-            "title": "SIMD-0630: FLH Slot Time Compensation",
-            "state": "open",
-            "type": "PR",
-            "labels": [
-              "stale"
-            ],
-            "updated_at": "2026-12-15T15:03:40Z",
-            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/630"
-          },
-          {
-            "number": 723,
-            "title": "SIMD-0723: Remove Durable Nonces",
-            "state": "open",
-            "type": "PR",
-            "labels": [],
-            "updated_at": "2026-12-12T12:09:14Z",
-            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/723"
-          }
-        ],
-        "solana_news": [],
-        "sources_ok": {
-          "rpc_health": true,
-          "rpc_epoch": true,
-          "rpc_slot": true,
-          "rpc_block_height": true,
-          "rpc_perf": true,
-          "rpc_votes": true,
-          "rpc_supply": true,
-          "rpc_fee_sampling": false,
-          "defillama_tvl": true,
-          "defillama_tvl_history": true,
-          "defillama_dex": true,
-          "defillama_stablecoins": true,
-          "defillama_comparison": true,
-          "coingecko": true,
-          "github_simd": true,
-          "statuspage": true,
-          "dune": false,
-          "solana_news": false,
-          "twitter": false,
-          "upgrade_radar": true
-        },
-        "comparison": {
-          "chains": [
-            "Solana",
-            "Ethereum",
-            "Base",
-            "Tron",
-            "Arbitrum"
-          ],
-          "tvl": {
-            "Solana": 4039663524.0091896,
-            "Ethereum": 32812811298.04404,
-            "Base": 3906570262.2614884,
-            "Tron": 3963556327.898643,
-            "Arbitrum": 1071729012.0475937
-          },
-          "dex": {
-            "Solana": {
-              "volume24h": 1071506003.6699998,
-              "change_1d_pct": 0.4
-            },
-            "Ethereum": {
-              "volume24h": 1162246841.39,
-              "change_1d_pct": -16.19
-            },
-            "Base": {
-              "volume24h": 944567810.04,
-              "change_1d_pct": -17.51
-            },
-            "Tron": {
-              "volume24h": 50220154,
-              "change_1d_pct": -27.73
-            },
-            "Arbitrum": {
-              "volume24h": 127084600.36999999,
-              "change_1d_pct": -17.87
-            }
-          },
-          "stablecoins": {
-            "Solana": 12620968461.030552,
-            "Ethereum": 130539485237.9419,
-            "Base": 5114655451.36144,
-            "Tron": 90893930964.08406,
-            "Arbitrum": 3239453148.1245484
-          }
-        },
-        "ecosystem_growth": {
-          "daily_active_addresses": {
-            "available": false,
-            "value": null,
-            "source": "dune"
-          },
-          "tokenized_equities": {
-            "available": false,
-            "volume_usd": null,
-            "aum_usd": null,
-            "holders": null,
-            "source": "dune (xStocks)"
-          }
-        },
-        "twitter": {
-          "tweets": [],
-          "degraded": [
-            "solana",
-            "SolanaFndn",
-            "SolanaFloor",
-            "solana_daily",
-            "SolanaEvents"
-          ]
-        },
-        "upgrades": {
-          "keyword_hits": [],
-          "watchlist": [
-            {
-              "number": 525,
-              "title": "SIMD-0525: Shorter slot times",
-              "state": "merged",
-              "type": "PR",
-              "keyword": "watchlist",
-              "labels": [],
-              "updated_at": "2026-05-14T19:05:47Z",
-              "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/525"
-            }
-          ],
-          "agave_releases": [
-            {
-              "name": "Release v4.5.1",
-              "tag": "v4.5.1",
-              "published_at": "2026-12-16T16:07:38Z",
-              "prerelease": true,
-              "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.1",
-              "repo": "anza-xyz/agave"
-            },
-            {
-              "name": "Release v4.5.0",
-              "tag": "v4.5.0",
-              "published_at": "2026-12-08T21:55:58Z",
-              "prerelease": false,
-              "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0",
-              "repo": "anza-xyz/agave"
-            },
-            {
-              "name": "Release v5.0.0-alpha.2",
-              "tag": "v5.0.0-alpha.2",
-              "published_at": "2026-12-08T14:53:34Z",
-              "prerelease": true,
-              "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2",
-              "repo": "anza-xyz/agave"
-            }
-          ],
-          "available": true
-        },
-        "health_score": {
-          "score": 76.4,
-          "grade": "fair",
-          "components": {
-            "network_status": 100,
-            "price_trend": 100.0,
-            "slot_time": 100.0,
-            "tps": 24.1,
-            "tvl_trend": 68.6,
-            "validators": 99.8
-          }
-        },
-        "baselines": {
-          "tps_avg": {
-            "label": "Avg TPS",
-            "current": 362.24,
-            "median": 534.1,
-            "min": 195.18,
-            "max": 1602.92,
-            "percentile": 28.5,
-            "higher_is_better": true,
-            "samples": 344
-          },
-          "slot_time_sec": {
-            "label": "Slot time (s)",
-            "current": 0.22,
-            "median": 0.22,
-            "min": 0.21,
-            "max": 0.27,
-            "percentile": 69.5,
-            "higher_is_better": false,
-            "samples": 344
-          },
-          "tvl_usd": {
-            "label": "TVL (USD)",
-            "current": 4039663524.01,
-            "median": 5765793819.94,
-            "min": 3809416199.53,
-            "max": 6803987783.6,
-            "percentile": 6.1,
-            "higher_is_better": true,
-            "samples": 344
-          },
-          "sol_price_usd": {
-            "label": "SOL price (USD)",
-            "current": 59.76,
-            "median": 101.59,
-            "min": 54.08,
-            "max": 124.28,
-            "percentile": 8.2,
-            "higher_is_better": true,
-            "samples": 340
-          },
-          "dex_volume_24h_usd": {
-            "label": "DEX volume 24h (USD)",
-            "current": 1071506003.67,
-            "median": 1894637021.19,
-            "min": 675930806.58,
-            "max": 3536797881.43,
-            "percentile": 9.6,
-            "higher_is_better": true,
-            "samples": 344
-          }
-        }
-      }
-    },
     {
       "ts": 1797666810,
       "metrics": {
@@ -12821,6 +12302,527 @@
             "min": 675930806.58,
             "max": 2800186102.63,
             "percentile": 19.3,
+            "higher_is_better": true,
+            "samples": 336
+          }
+        }
+      }
+    },
+    {
+      "ts": 1798152768,
+      "metrics": {
+        "tps": {
+          "avg": 580.209,
+          "max": 740.018,
+          "samples": 10
+        },
+        "non_vote_tps": {
+          "avg": 580.208
+        },
+        "slot_time_sec": {
+          "avg": 0.218
+        },
+        "epoch": {
+          "number": 1124,
+          "slot_index": 2543,
+          "slots_in_epoch": 432000,
+          "progress_pct": 0.59,
+          "slots_remaining": 429457,
+          "transaction_count": 572678608851
+        },
+        "block_height": 463571116,
+        "slot": 485570543,
+        "health": "ok",
+        "validators": {
+          "active_count": 641,
+          "delinquent_count": 49,
+          "active_stake_sol": 415523870.1,
+          "delinquent_stake_sol": 1083045.7,
+          "delinquent_stake_pct": 0.26,
+          "avg_commission_pct": 14.110764430577223,
+          "nakamoto_coefficient": 17,
+          "stake_distribution_pct": [
+            4.129,
+            3.91,
+            2.667,
+            2.512,
+            2.372,
+            2.22,
+            2.144,
+            1.954,
+            1.668,
+            1.581,
+            1.51,
+            1.325,
+            1.127,
+            1.075,
+            1.049,
+            1.014,
+            0.976
+          ],
+          "top_by_stake": [
+            {
+              "pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
+              "node": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
+              "stake_sol": 17203129.0,
+              "stake_pct": 4.13,
+              "commission_pct": 7,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
+              "node": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
+              "stake_sol": 16288387.0,
+              "stake_pct": 3.91,
+              "commission_pct": 0,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
+              "node": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
+              "stake_sol": 11112926.0,
+              "stake_pct": 2.67,
+              "commission_pct": 0,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
+              "node": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
+              "stake_sol": 10463897.0,
+              "stake_pct": 2.51,
+              "commission_pct": 10,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
+              "node": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
+              "stake_sol": 9881856.0,
+              "stake_pct": 2.37,
+              "commission_pct": 0,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
+              "node": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
+              "stake_sol": 9248954.0,
+              "stake_pct": 2.22,
+              "commission_pct": 7,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
+              "node": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
+              "stake_sol": 8931338.0,
+              "stake_pct": 2.14,
+              "commission_pct": 5,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
+              "node": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
+              "stake_sol": 8139604.0,
+              "stake_pct": 1.95,
+              "commission_pct": 7,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
+              "node": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
+              "stake_sol": 6950743.0,
+              "stake_pct": 1.67,
+              "commission_pct": 0,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
+              "node": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
+              "stake_sol": 6587477.0,
+              "stake_pct": 1.58,
+              "commission_pct": 5,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "GHViLgbrJdZDPb6sphRbeuPNM9cmjsFuGWzrTF1sKF5n",
+              "node": "5Cchr1XGEg7dbBXByV5NY2ad8jfxAM7HA3x8D56rq9Ux",
+              "stake_sol": 6288772.0,
+              "stake_pct": 1.51,
+              "commission_pct": 10,
+              "last_vote_slot": 485570536
+            },
+            {
+              "pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
+              "node": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
+              "stake_sol": 5518689.0,
+              "stake_pct": 1.32,
+              "commission_pct": 5,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "2tucttroqFNXsrYeMBQ8LfzKNfgwT2rHBzAF6RzbbHEp",
+              "node": "Fc6NNdS2j3EmrWbU6Uqt6wsKB5ef72NjaWfNxKYbULGD",
+              "stake_sol": 4695702.0,
+              "stake_pct": 1.13,
+              "commission_pct": 5,
+              "last_vote_slot": 485570536
+            },
+            {
+              "pubkey": "HZKopZYvv8v6un2H6KUNVQCnK5zM9emKKezvqhTBSpEc",
+              "node": "9jxgosAfHgHzwnxsHw4RAZYaLVokMbnYtmiZBreynGFP",
+              "stake_sol": 4477330.0,
+              "stake_pct": 1.07,
+              "commission_pct": 100,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "HimWQUK61d9wxhw7EYu9jUje7xQiDs4jKexaTSvuCmXE",
+              "node": "9rkJMARqK6VBkcxGfKBAwnA44gPAfGxPbPsfsggFNDSQ",
+              "stake_sol": 4369989.0,
+              "stake_pct": 1.05,
+              "commission_pct": 8,
+              "last_vote_slot": 485570536
+            },
+            {
+              "pubkey": "FKsC411dik9ktS6xPADxs4Fk2SCENvAiuccQHLAPndvk",
+              "node": "GnC339vkyXRm1jRX69dt9mapPPu2LbzXfSDoxc91qta6",
+              "stake_sol": 4225946.0,
+              "stake_pct": 1.01,
+              "commission_pct": 7,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "3ZYJxzCeweSoh2Jj7oCgencFs9y27iKmXJeqYapje1cj",
+              "node": "EkvdKhULbMFqjKBKotAzGi3kwMvMpYNDKJXXQQmi6C1f",
+              "stake_sol": 4066942.0,
+              "stake_pct": 0.98,
+              "commission_pct": 100,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "EcEowA4GKDsdVBF9PNAZa6c9M4WgYG8y4GnpZSUaqioS",
+              "node": "5ZqveVffQPiUbkjBg4KD9kib1MKHLqiFno4ke9jSq9qk",
+              "stake_sol": 4027631.0,
+              "stake_pct": 0.97,
+              "commission_pct": 100,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "AZoCYB4VgoM9DR9f1ZFcBn8xPSbtbqoxZnKJR7tkvEoX",
+              "node": "FBKFWadXZJahGtFitAsBvbqh5968gLY7dMBBJUoUjeNi",
+              "stake_sol": 4008726.0,
+              "stake_pct": 0.96,
+              "commission_pct": 100,
+              "last_vote_slot": 485570543
+            },
+            {
+              "pubkey": "G9x1mqewTeVnXLmv3FamYD5tq1AdS395RHH3MLQPj6TY",
+              "node": "BtsmiEEvnSuUnKxqXj2PZRYpPJAc7C34mGz8gtJ1DAaH",
+              "stake_sol": 3996471.0,
+              "stake_pct": 0.96,
+              "commission_pct": 100,
+              "last_vote_slot": 485570543
+            }
+          ]
+        },
+        "supply": {
+          "circulating_sol": 596582623.1,
+          "non_circulating_sol": 43275201.9
+        },
+        "fees": {
+          "median_fee_lamports": null,
+          "median_fee_sol": null,
+          "sampled_blocks": 0,
+          "sampled_txs": 0,
+          "rev_est_per_block_sol": null,
+          "rev_est_24h_sol": null,
+          "method": "sampled block meta.fee (estimates)"
+        },
+        "economics": {
+          "sol_price_usd": 60.77,
+          "sol_price_24h_change_pct": 3.433898143300318,
+          "tvl_usd": 4075235400.072218,
+          "tvl_24h_change_pct": 0.67,
+          "dex_volume_24h_usd": 1244080667.71,
+          "dex_volume_24h_change_pct": -14.1,
+          "stablecoin_supply_usd": 12524843713.029491
+        },
+        "status_page": {
+          "indicator": "none",
+          "description": "All Systems Operational",
+          "page_name": "Solana"
+        },
+        "simd": [
+          {
+            "number": 745,
+            "title": "withdraw SIMD-0602",
+            "state": "open",
+            "type": "PR",
+            "labels": [],
+            "updated_at": "2026-12-24T00:40:08Z",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/745"
+          },
+          {
+            "number": 791,
+            "title": "SIMD-0791: Increase TxV1 and TxV2 Size Limit to 12 KiB",
+            "state": "open",
+            "type": "PR",
+            "labels": [],
+            "updated_at": "2026-12-23T16:12:12Z",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/791"
+          },
+          {
+            "number": 675,
+            "title": "SIMD-0675: Geo-Aware Leader Schedule",
+            "state": "open",
+            "type": "PR",
+            "labels": [],
+            "updated_at": "2026-12-21T22:26:56Z",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/675"
+          },
+          {
+            "number": 783,
+            "title": "Increase TxV1/TxV2 maximum serialized transaction size to 12,288 bytes (12 KiB)",
+            "state": "open",
+            "type": "issue",
+            "labels": [],
+            "updated_at": "2026-12-20T16:35:19Z",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/issues/783"
+          },
+          {
+            "number": 780,
+            "title": "Request Access (Level [X]) for [Username]",
+            "state": "open",
+            "type": "issue",
+            "labels": [
+              "access"
+            ],
+            "updated_at": "2026-12-19T09:53:05Z",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/issues/780"
+          },
+          {
+            "number": 779,
+            "title": "Bump the npm_and_yarn group across 1 directory with 5 updates",
+            "state": "open",
+            "type": "PR",
+            "labels": [
+              "dependencies",
+              "javascript"
+            ],
+            "updated_at": "2026-12-19T04:50:18Z",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/779"
+          },
+          {
+            "number": 773,
+            "title": "PQ Derivation Path working group",
+            "state": "open",
+            "type": "issue",
+            "labels": [],
+            "updated_at": "2026-12-17T10:58:52Z",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/issues/773"
+          },
+          {
+            "number": 503,
+            "title": "SIMD-0503: Static Sysvars",
+            "state": "open",
+            "type": "PR",
+            "labels": [],
+            "updated_at": "2026-12-10T19:50:21Z",
+            "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/503"
+          }
+        ],
+        "solana_news": [],
+        "sources_ok": {
+          "rpc_health": true,
+          "rpc_epoch": true,
+          "rpc_slot": true,
+          "rpc_block_height": true,
+          "rpc_perf": true,
+          "rpc_votes": true,
+          "rpc_supply": true,
+          "rpc_fee_sampling": false,
+          "defillama_tvl": true,
+          "defillama_tvl_history": true,
+          "defillama_dex": true,
+          "defillama_stablecoins": true,
+          "defillama_comparison": true,
+          "coingecko": true,
+          "github_simd": true,
+          "statuspage": true,
+          "dune": false,
+          "solana_news": false,
+          "twitter": false,
+          "upgrade_radar": true
+        },
+        "comparison": {
+          "chains": [
+            "Solana",
+            "Ethereum",
+            "Base",
+            "Tron",
+            "Arbitrum"
+          ],
+          "tvl": {
+            "Solana": 4075235400.072218,
+            "Ethereum": 33041397980.643585,
+            "Base": 4127723797.778954,
+            "Tron": 4013438919.7723427,
+            "Arbitrum": 1091633401.7691865
+          },
+          "dex": {
+            "Solana": {
+              "volume24h": 1244080667.71,
+              "change_1d_pct": -14.1
+            },
+            "Ethereum": {
+              "volume24h": 990534142.8100001,
+              "change_1d_pct": -24.65
+            },
+            "Base": {
+              "volume24h": 924727018.17,
+              "change_1d_pct": -13.34
+            },
+            "Tron": {
+              "volume24h": 68419441,
+              "change_1d_pct": -22.43
+            },
+            "Arbitrum": {
+              "volume24h": 134305529.13,
+              "change_1d_pct": -22.64
+            }
+          },
+          "stablecoins": {
+            "Solana": 12524843713.029491,
+            "Ethereum": 130524575693.13948,
+            "Base": 5221150560.397048,
+            "Tron": 90782671932.1767,
+            "Arbitrum": 3159147636.5925875
+          }
+        },
+        "ecosystem_growth": {
+          "daily_active_addresses": {
+            "available": false,
+            "value": null,
+            "source": "dune"
+          },
+          "tokenized_equities": {
+            "available": false,
+            "volume_usd": null,
+            "aum_usd": null,
+            "holders": null,
+            "source": "dune (xStocks)"
+          }
+        },
+        "twitter": {
+          "tweets": [],
+          "degraded": [
+            "solana",
+            "SolanaFndn",
+            "SolanaFloor",
+            "solana_daily",
+            "SolanaEvents"
+          ]
+        },
+        "upgrades": {
+          "keyword_hits": [],
+          "watchlist": [
+            {
+              "number": 525,
+              "title": "SIMD-0525: Shorter slot times",
+              "state": "merged",
+              "type": "PR",
+              "keyword": "watchlist",
+              "labels": [],
+              "updated_at": "2026-05-14T19:05:47Z",
+              "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/525"
+            }
+          ],
+          "agave_releases": [
+            {
+              "name": "Release v5.0.0-beta.0",
+              "tag": "v5.0.0-beta.0",
+              "published_at": "2026-12-23T03:12:18Z",
+              "prerelease": true,
+              "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-beta.0",
+              "repo": "anza-xyz/agave"
+            },
+            {
+              "name": "Release v4.5.2",
+              "tag": "v4.5.2",
+              "published_at": "2026-12-22T06:35:41Z",
+              "prerelease": false,
+              "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.2",
+              "repo": "anza-xyz/agave"
+            },
+            {
+              "name": "Release v4.5.1",
+              "tag": "v4.5.1",
+              "published_at": "2026-12-16T16:07:38Z",
+              "prerelease": false,
+              "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.1",
+              "repo": "anza-xyz/agave"
+            }
+          ],
+          "available": true
+        },
+        "health_score": {
+          "score": 77.0,
+          "grade": "fair",
+          "components": {
+            "network_status": 100,
+            "price_trend": 84.3,
+            "slot_time": 100.0,
+            "tps": 38.7,
+            "tvl_trend": 56.7,
+            "validators": 94.8
+          }
+        },
+        "baselines": {
+          "tps_avg": {
+            "label": "Avg TPS",
+            "current": 580.21,
+            "median": 465.08,
+            "min": 195.18,
+            "max": 1602.92,
+            "percentile": 61.6,
+            "higher_is_better": true,
+            "samples": 336
+          },
+          "slot_time_sec": {
+            "label": "Slot time (s)",
+            "current": 0.22,
+            "median": 0.22,
+            "min": 0.21,
+            "max": 0.27,
+            "percentile": 78.0,
+            "higher_is_better": false,
+            "samples": 336
+          },
+          "tvl_usd": {
+            "label": "TVL (USD)",
+            "current": 4075235400.07,
+            "median": 5524529694.23,
+            "min": 3809416199.53,
+            "max": 6803987783.6,
+            "percentile": 10.7,
+            "higher_is_better": true,
+            "samples": 336
+          },
+          "sol_price_usd": {
+            "label": "SOL price (USD)",
+            "current": 60.77,
+            "median": 96.39,
+            "min": 54.08,
+            "max": 124.28,
+            "percentile": 15.7,
+            "higher_is_better": true,
+            "samples": 332
+          },
+          "dex_volume_24h_usd": {
+            "label": "DEX volume 24h (USD)",
+            "current": 1244080667.71,
+            "median": 1715654561.15,
+            "min": 675930806.58,
+            "max": 2800186102.63,
+            "percentile": 19.6,
             "higher_is_better": true,
             "samples": 336
           }
