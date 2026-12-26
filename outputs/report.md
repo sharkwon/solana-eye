@@ -1,20 +1,21 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2026-12-26T09:56:31Z UTC — refresh every 60 min_
+_Auto-generated at 2026-12-26T16:23:46Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
 - 🔵 Validators Delinquent: 54 validators delinquent (0.07% of stake)
+- 🔵 DEX Volume 24h Change Pct: DEX volume dropped 12.0% in 24h
 
 ## ❤️ Solana Health Score
 
-66.6/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+70.7/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
-| price_trend | 15.8 |
+| price_trend | 35.8 |
 | slot_time | 100.0 |
-| tps | 23.9 |
-| tvl_trend | 47.4 |
+| tps | 29.3 |
+| tvl_trend | 56.7 |
 | validators | 98.6 |
 
 ## Network Performance
@@ -22,18 +23,18 @@ _Auto-generated at 2026-12-26T09:56:31Z UTC — refresh every 60 min_
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 358.20 |
-| Peak TPS | 464.55 |
-| Non-vote TPS | 358.20 |
-| Avg slot time | 0.2170 s |
-| Slot | 486,154,481 |
-| Block height | 464,154,440 |
+| Avg TPS (10 samples) | 439.36 |
+| Peak TPS | 529.17 |
+| Non-vote TPS | 439.36 |
+| Avg slot time | 0.2150 s |
+| Slot | 486,262,008 |
+| Block height | 464,261,871 |
 
 ### Epoch
 
-- Epoch 1125 — 35.76% complete (154,480/432,000 slots)
-- Slots remaining: 277,520
-- Total transactions (all-time): 572,887,348,034
+- Epoch 1125 — 60.65% complete (262,007/432,000 slots)
+- Slots remaining: 169,993
+- Total transactions (all-time): 572,925,568,871
 
 ## Validators
 
@@ -43,7 +44,7 @@ _Auto-generated at 2026-12-26T09:56:31Z UTC — refresh every 60 min_
 | Delinquent validators | 54 |
 | Total active stake | 416,514,841 SOL |
 | Delinquent stake | 284,707 SOL (0.07%) |
-| Avg commission | 13.61% |
+| Avg commission | 13.77% |
 | Nakamoto coefficient | 17 (validators controlling >33% of active stake) |
 
 ### Top 20 Validators by Stake
@@ -75,37 +76,62 @@ _Auto-generated at 2026-12-26T09:56:31Z UTC — refresh every 60 min_
 
 | Metric | Value |
 |---|---|
-| SOL price | $59.85 (-3.42% 24h) |
-| TVL | $4,085,159,164.33 (-0.26% 24h) |
-| DEX volume 24h | $1,385,693,794.48 (-2.08%) |
-| Stablecoin supply | $12,462,274,864.50 |
+| SOL price | $60.09 (-1.42% 24h) |
+| TVL | $4,095,525,044.18 (+0.67% 24h) |
+| DEX volume 24h | $1,245,638,499.48 (-11.98%) |
+| Stablecoin supply | $12,461,543,778.60 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 596,637,052 SOL
+- Circulating: 596,636,950 SOL
 - Non-circulating: 43,280,807 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $4,085,159,164.33 | $1,385,693,794.48 | $12,462,274,864.50 |
-| Ethereum | $33,523,459,623.50 | $1,139,514,816.83 | $131,087,155,200.53 |
-| Base | $4,158,794,717.02 | $961,000,678.41 | $5,207,406,397.19 |
-| Tron | $4,005,736,674.51 | $39,146,809 | $90,766,925,738.82 |
-| Arbitrum | $1,100,496,008.86 | $128,668,170.83 | $3,105,171,453.73 |
+| Solana | $4,095,525,044.18 | $1,245,638,499.48 | $12,461,543,778.60 |
+| Ethereum | $33,668,528,368.62 | $1,139,514,816.83 | $131,111,959,409.41 |
+| Base | $4,174,361,383.43 | $961,000,678.41 | $5,205,897,278.20 |
+| Tron | $4,019,825,680.31 | $39,146,809 | $90,762,266,403.64 |
+| Arbitrum | $1,103,539,065.14 | $128,668,170.83 | $3,131,275,542.75 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 358.20 | 450.31 | 32th |
-| Slot time (s) | 0.22 | 0.22 | 74th |
-| TVL (USD) | 4,085,159,164.33 | 5,452,377,115.11 | 12th |
-| SOL price (USD) | 59.85 | 95.42 | 13th |
-| DEX volume 24h (USD) | 1,385,693,794.48 | 1,677,928,733.70 | 29th |
+| Avg TPS | 439.36 | 448.54 | 47th |
+| Slot time (s) | 0.21 | 0.22 | 47th |
+| TVL (USD) | 4,095,525,044.18 | 5,450,738,511.17 | 14th |
+| SOL price (USD) | 60.09 | 94.95 | 14th |
+| DEX volume 24h (USD) | 1,245,638,499.48 | 1,659,192,614.93 | 20th |
+
+## Ecosystem / Development News
+
+Recently updated SIMD proposals (solana-foundation/simd):
+
+- #750 SIMD-0152 incorrectly marked as implemented (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/issues/750)
+- #794 SIMD-0385: document two sanitization rules for v1 transactions (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/794)
+- #793 Mark SIMD-0433, 0449, 0460, 0500, 0512 and 0599 as Activated (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/793)
+- #791 SIMD-0791: Increase TxV1 and TxV2 Size Limit to 12 KiB (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/791)
+- #792 SIMD-0792: Message Hash Entry Leaves (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/792)
+- #745 withdraw SIMD-0602 (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/745)
+- #675 SIMD-0675: Geo-Aware Leader Schedule (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/675)
+- #783 Increase TxV1/TxV2 maximum serialized transaction size to 12,288 bytes (12 KiB) (labels: —) — [link](https://github.com/solana-foundation/solana-improvement-documents/issues/783)
+
+## Upgrade Radar
+
+_Upcoming protocol upgrades tracked from the SIMD repo (keyless)._
+
+- SIMD #525 — SIMD-0525: Shorter slot times (MERGED) — [link](https://github.com/solana-foundation/solana-improvement-documents/pull/525)
+
+Latest Agave client releases:
+
+- Release v5.0.0-beta.0 (pre-release) — 2026-12-23 — [link](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-beta.0)
+- Release v4.5.2 — 2026-12-22 — [link](https://github.com/anza-xyz/agave/releases/tag/v4.5.2)
+- Release v4.5.1 — 2026-12-16 — [link](https://github.com/anza-xyz/agave/releases/tag/v4.5.1)
 
 ## Network Status
 
@@ -129,11 +155,11 @@ _Auto-generated at 2026-12-26T09:56:31Z UTC — refresh every 60 min_
 | defillama_stablecoins | ✅ |
 | defillama_comparison | ✅ |
 | coingecko | ✅ |
-| github_simd | ❌ |
+| github_simd | ✅ |
 | statuspage | ✅ |
 | dune | ❌ |
 | solana_news | ❌ |
 | twitter | ❌ |
-| upgrade_radar | ❌ |
+| upgrade_radar | ✅ |
 
 _Generated by [Solana Eye](https://github.com/sharkwon/solana-eye) — keyless, stdlib-only, reproducible._
