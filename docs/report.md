@@ -1,50 +1,50 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2026-12-26T20:53:10Z UTC — refresh every 60 min_
+_Auto-generated at 2026-12-27T00:45:59Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
-- 🔵 Validators Delinquent: 55 validators delinquent (0.1% of stake)
-- 🔵 DEX Volume 24h Change Pct: DEX volume dropped 12.0% in 24h
+- 🔵 Validators Delinquent: 54 validators delinquent (0.07% of stake)
+- 🔵 DEX Volume 24h Change Pct: DEX volume dropped 16.6% in 24h
 
 ## ❤️ Solana Health Score
 
-71.3/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+70.0/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
-| price_trend | 41.1 |
+| price_trend | 27.4 |
 | slot_time | 100.0 |
-| tps | 30.2 |
-| tvl_trend | 56.7 |
-| validators | 98.0 |
+| tps | 29.5 |
+| tvl_trend | 56.5 |
+| validators | 98.6 |
 
 ## Network Performance
 
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 453.59 |
-| Peak TPS | 579.13 |
-| Non-vote TPS | 453.59 |
-| Avg slot time | 0.2170 s |
-| Slot | 486,336,784 |
-| Block height | 464,336,544 |
+| Avg TPS (10 samples) | 442.32 |
+| Peak TPS | 550.44 |
+| Non-vote TPS | 442.32 |
+| Avg slot time | 0.2160 s |
+| Slot | 486,401,493 |
+| Block height | 464,401,192 |
 
 ### Epoch
 
-- Epoch 1125 — 77.96% complete (336,784/432,000 slots)
-- Slots remaining: 95,216
-- Total transactions (all-time): 572,959,989,357
+- Epoch 1125 — 92.94% complete (401,493/432,000 slots)
+- Slots remaining: 30,507
+- Total transactions (all-time): 572,987,768,631
 
 ## Validators
 
 | Metric | Value |
 |---|---|
-| Active validators | 636 |
-| Delinquent validators | 55 |
-| Total active stake | 416,388,871 SOL |
-| Delinquent stake | 410,678 SOL (0.10%) |
-| Avg commission | 13.78% |
+| Active validators | 637 |
+| Delinquent validators | 54 |
+| Total active stake | 416,514,841 SOL |
+| Delinquent stake | 284,707 SOL (0.07%) |
+| Avg commission | 13.77% |
 | Nakamoto coefficient | 17 (validators controlling >33% of active stake) |
 
 ### Top 20 Validators by Stake
@@ -76,37 +76,37 @@ _Auto-generated at 2026-12-26T20:53:10Z UTC — refresh every 60 min_
 
 | Metric | Value |
 |---|---|
-| SOL price | $60.25 (-0.89% 24h) |
-| TVL | $4,097,299,780.12 (+0.67% 24h) |
-| DEX volume 24h | $1,245,638,499.48 (-11.98%) |
-| Stablecoin supply | $12,459,859,867.05 |
+| SOL price | $59.90 (-2.26% 24h) |
+| TVL | $4,080,964,843.85 (+0.65% 24h) |
+| DEX volume 24h | $1,038,249,716.72 (-16.65%) |
+| Stablecoin supply | $12,488,097,020.37 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 596,636,853 SOL
+- Circulating: 596,636,778 SOL
 - Non-circulating: 43,280,807 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $4,097,299,780.12 | $1,245,638,499.48 | $12,459,859,867.05 |
-| Ethereum | $33,711,059,207.08 | $1,139,514,816.83 | $131,065,240,477.92 |
-| Base | $4,188,082,504.29 | $947,276,402.41 | $5,200,547,570.08 |
-| Tron | $4,019,599,904.92 | $39,146,809 | $90,768,057,859.70 |
-| Arbitrum | $1,104,351,206.49 | $128,668,170.83 | $3,131,773,726.13 |
+| Solana | $4,080,964,843.85 | $1,038,249,716.72 | $12,488,097,020.37 |
+| Ethereum | $33,632,225,988.15 | $1,106,613,851.44 | $131,063,064,827.64 |
+| Base | $4,185,013,558.58 | $632,182,012.33 | $5,193,930,623.76 |
+| Tron | $4,016,112,754.51 | $39,206,907 | $90,773,998,267.62 |
+| Arbitrum | $1,101,615,334.22 | $81,779,979.75 | $3,129,636,765.30 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 453.59 | 447.93 | 51th |
-| Slot time (s) | 0.22 | 0.22 | 75th |
-| TVL (USD) | 4,097,299,780.12 | 5,450,495,658.26 | 14th |
-| SOL price (USD) | 60.25 | 94.94 | 15th |
-| DEX volume 24h (USD) | 1,245,638,499.48 | 1,649,284,605.63 | 21th |
+| Avg TPS | 442.32 | 447.93 | 48th |
+| Slot time (s) | 0.22 | 0.22 | 62th |
+| TVL (USD) | 4,080,964,843.85 | 5,445,109,984.99 | 11th |
+| SOL price (USD) | 59.90 | 94.64 | 13th |
+| DEX volume 24h (USD) | 1,038,249,716.72 | 1,649,282,011.63 | 12th |
 
 ## Ecosystem / Development News
 
