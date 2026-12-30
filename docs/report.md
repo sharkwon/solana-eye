@@ -1,5 +1,5 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2026-12-30T15:07:04Z UTC — refresh every 60 min_
+_Auto-generated at 2026-12-30T21:22:17Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
 - 🔵 Validators Delinquent: 56 validators delinquent (0.04% of stake)
@@ -7,15 +7,15 @@ _Auto-generated at 2026-12-30T15:07:04Z UTC — refresh every 60 min_
 
 ## ❤️ Solana Health Score
 
-75.3/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+75.6/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
-| price_trend | 63.1 |
+| price_trend | 47.9 |
 | slot_time | 100.0 |
-| tps | 36.9 |
-| tvl_trend | 55.8 |
+| tps | 42.7 |
+| tvl_trend | 56.7 |
 | validators | 99.2 |
 
 ## Network Performance
@@ -23,18 +23,18 @@ _Auto-generated at 2026-12-30T15:07:04Z UTC — refresh every 60 min_
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 553.73 |
-| Peak TPS | 619.07 |
-| Non-vote TPS | 553.73 |
-| Avg slot time | 0.2160 s |
-| Slot | 487,838,077 |
-| Block height | 465,836,917 |
+| Avg TPS (10 samples) | 641.06 |
+| Peak TPS | 760.27 |
+| Non-vote TPS | 641.06 |
+| Avg slot time | 0.2170 s |
+| Slot | 487,942,034 |
+| Block height | 465,940,806 |
 
 ### Epoch
 
-- Epoch 1129 — 25.48% complete (110,077/432,000 slots)
-- Slots remaining: 321,923
-- Total transactions (all-time): 573,623,479,267
+- Epoch 1129 — 49.54% complete (214,034/432,000 slots)
+- Slots remaining: 217,966
+- Total transactions (all-time): 573,693,168,520
 
 ## Validators
 
@@ -44,7 +44,7 @@ _Auto-generated at 2026-12-30T15:07:04Z UTC — refresh every 60 min_
 | Delinquent validators | 56 |
 | Total active stake | 417,008,872 SOL |
 | Delinquent stake | 159,889 SOL (0.04%) |
-| Avg commission | 13.75% |
+| Avg commission | 13.91% |
 | Nakamoto coefficient | 17 (validators controlling >33% of active stake) |
 
 ### Top 20 Validators by Stake
@@ -76,37 +76,37 @@ _Auto-generated at 2026-12-30T15:07:04Z UTC — refresh every 60 min_
 
 | Metric | Value |
 |---|---|
-| SOL price | $60.39 (+1.31% 24h) |
-| TVL | $4,117,902,321.48 (+0.58% 24h) |
+| SOL price | $58.91 (-0.21% 24h) |
+| TVL | $4,070,828,861.44 (+0.67% 24h) |
 | DEX volume 24h | $1,139,906,819.97 (-5.72%) |
-| Stablecoin supply | $12,387,767,215.55 |
+| Stablecoin supply | $12,349,209,196.17 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 596,855,734 SOL
-- Non-circulating: 43,302,534 SOL
+- Circulating: 596,851,876 SOL
+- Non-circulating: 43,306,209 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $4,117,902,321.48 | $1,139,906,819.97 | $12,387,767,215.55 |
-| Ethereum | $33,292,019,705.48 | $1,002,067,701.45 | $131,625,154,630.01 |
-| Base | $4,156,181,520.19 | $845,630,302.26 | $5,240,613,809.22 |
-| Tron | $3,979,064,991.93 | $60,050,409 | $90,115,912,815.17 |
-| Arbitrum | $1,109,116,429.19 | $93,761,663.72 | $3,000,138,875.09 |
+| Solana | $4,070,828,861.44 | $1,139,906,819.97 | $12,349,209,196.17 |
+| Ethereum | $32,987,076,065.98 | $1,002,067,701.45 | $131,893,465,704.66 |
+| Base | $4,126,277,816.60 | $845,630,302.26 | $5,256,945,684.37 |
+| Tron | $3,983,008,640.27 | $60,050,409 | $90,125,401,725.62 |
+| Arbitrum | $1,105,289,949.48 | $93,761,663.72 | $3,008,453,385.34 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 553.73 | 442.24 | 66th |
-| Slot time (s) | 0.22 | 0.22 | 66th |
-| TVL (USD) | 4,117,902,321.48 | 5,333,217,511.14 | 19th |
-| SOL price (USD) | 60.39 | 90.47 | 19th |
-| DEX volume 24h (USD) | 1,139,906,819.97 | 1,579,882,217.57 | 21th |
+| Avg TPS | 641.06 | 442.24 | 70th |
+| Slot time (s) | 0.22 | 0.22 | 80th |
+| TVL (USD) | 4,070,828,861.44 | 5,311,575,492.64 | 11th |
+| SOL price (USD) | 58.91 | 90.09 | 10th |
+| DEX volume 24h (USD) | 1,139,906,819.97 | 1,572,871,891.47 | 21th |
 
 ## Ecosystem / Development News
 
