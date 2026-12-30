@@ -1,112 +1,112 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2026-12-30T06:21:30Z UTC — refresh every 60 min_
+_Auto-generated at 2026-12-30T15:07:04Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
-- 🔵 Validators Delinquent: 57 validators delinquent (0.03% of stake)
-- 🔵 DEX Volume 24h Change Pct: DEX volume dropped 7.7% in 24h
+- 🔵 Validators Delinquent: 56 validators delinquent (0.04% of stake)
+- 🔵 DEX Volume 24h Change Pct: DEX volume dropped 5.7% in 24h
 
 ## ❤️ Solana Health Score
 
-74.6/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+75.3/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
-| price_trend | 52.7 |
+| price_trend | 63.1 |
 | slot_time | 100.0 |
-| tps | 37.1 |
-| tvl_trend | 57.6 |
-| validators | 99.4 |
+| tps | 36.9 |
+| tvl_trend | 55.8 |
+| validators | 99.2 |
 
 ## Network Performance
 
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 556.24 |
-| Peak TPS | 662.17 |
-| Non-vote TPS | 556.24 |
-| Avg slot time | 0.2150 s |
-| Slot | 487,692,069 |
-| Block height | 465,690,957 |
+| Avg TPS (10 samples) | 553.73 |
+| Peak TPS | 619.07 |
+| Non-vote TPS | 553.73 |
+| Avg slot time | 0.2160 s |
+| Slot | 487,838,077 |
+| Block height | 465,836,917 |
 
 ### Epoch
 
-- Epoch 1128 — 91.68% complete (396,068/432,000 slots)
-- Slots remaining: 35,932
-- Total transactions (all-time): 573,561,485,998
+- Epoch 1129 — 25.48% complete (110,077/432,000 slots)
+- Slots remaining: 321,923
+- Total transactions (all-time): 573,623,479,267
 
 ## Validators
 
 | Metric | Value |
 |---|---|
-| Active validators | 636 |
-| Delinquent validators | 57 |
-| Total active stake | 416,188,959 SOL |
-| Delinquent stake | 136,818 SOL (0.03%) |
-| Avg commission | 13.62% |
+| Active validators | 637 |
+| Delinquent validators | 56 |
+| Total active stake | 417,008,872 SOL |
+| Delinquent stake | 159,889 SOL (0.04%) |
+| Avg commission | 13.75% |
 | Nakamoto coefficient | 17 (validators controlling >33% of active stake) |
 
 ### Top 20 Validators by Stake
 
 | Rank | Vote Account (prefix) | Stake (SOL) | Stake % | Commission |
 |---|---|---|---|---|
-| 1 | CcaHc2L4… | 17,226,893 | 4.14% | 7% |
-| 2 | he1iusun… | 16,290,300 | 3.91% | 0% |
-| 3 | 3N7s9zXM… | 11,608,982 | 2.79% | 0% |
-| 4 | 51JBzSTU… | 10,514,677 | 2.53% | 10% |
-| 5 | 8GbwASqd… | 9,888,437 | 2.38% | 0% |
-| 6 | 26pV97Ce… | 9,174,047 | 2.20% | 7% |
-| 7 | CatzoSMU… | 9,050,842 | 2.17% | 5% |
-| 8 | 9QU2QSxh… | 8,165,233 | 1.96% | 7% |
-| 9 | DumiCKHV… | 6,955,106 | 1.67% | 0% |
-| 10 | DdCNGDpP… | 6,605,505 | 1.59% | 5% |
-| 11 | GHViLgbr… | 6,313,629 | 1.52% | 10% |
-| 12 | CvSb7wdQ… | 4,920,388 | 1.18% | 5% |
-| 13 | 2tucttro… | 4,780,321 | 1.15% | 5% |
-| 14 | HZKopZYv… | 4,477,330 | 1.08% | 100% |
-| 15 | HimWQUK6… | 4,426,402 | 1.06% | 8% |
-| 16 | FKsC411d… | 4,227,825 | 1.02% | 7% |
-| 17 | 3ZYJxzCe… | 4,068,677 | 0.98% | 100% |
-| 18 | EcEowA4G… | 4,043,531 | 0.97% | 100% |
-| 19 | AZoCYB4V… | 4,006,137 | 0.96% | 100% |
-| 20 | G9x1mqew… | 3,991,518 | 0.96% | 100% |
+| 1 | CcaHc2L4… | 17,255,460 | 4.14% | 7% |
+| 2 | he1iusun… | 16,295,537 | 3.91% | 0% |
+| 3 | 3N7s9zXM… | 11,624,551 | 2.79% | 0% |
+| 4 | 51JBzSTU… | 10,514,097 | 2.52% | 10% |
+| 5 | 8GbwASqd… | 9,891,075 | 2.37% | 0% |
+| 6 | 26pV97Ce… | 9,178,527 | 2.20% | 7% |
+| 7 | CatzoSMU… | 8,907,105 | 2.14% | 5% |
+| 8 | 9QU2QSxh… | 8,165,666 | 1.96% | 7% |
+| 9 | DumiCKHV… | 6,956,577 | 1.67% | 0% |
+| 10 | DdCNGDpP… | 6,610,882 | 1.58% | 5% |
+| 11 | GHViLgbr… | 6,322,981 | 1.52% | 10% |
+| 12 | CvSb7wdQ… | 5,048,142 | 1.21% | 5% |
+| 13 | 2tucttro… | 4,861,491 | 1.17% | 5% |
+| 14 | HZKopZYv… | 4,477,330 | 1.07% | 100% |
+| 15 | HimWQUK6… | 4,426,993 | 1.06% | 8% |
+| 16 | FKsC411d… | 4,228,350 | 1.01% | 7% |
+| 17 | 3ZYJxzCe… | 4,068,526 | 0.98% | 100% |
+| 18 | EcEowA4G… | 4,038,048 | 0.97% | 100% |
+| 19 | AZoCYB4V… | 4,010,982 | 0.96% | 100% |
+| 20 | G9x1mqew… | 3,988,920 | 0.96% | 100% |
 
 ## Economics
 
 | Metric | Value |
 |---|---|
-| SOL price | $60.25 (+0.27% 24h) |
-| TVL | $4,100,831,083.62 (+0.76% 24h) |
-| DEX volume 24h | $1,116,409,374.97 (-7.66%) |
-| Stablecoin supply | $12,369,138,471.53 |
+| SOL price | $60.39 (+1.31% 24h) |
+| TVL | $4,117,902,321.48 (+0.58% 24h) |
+| DEX volume 24h | $1,139,906,819.97 (-5.72%) |
+| Stablecoin supply | $12,387,767,215.55 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 596,800,775 SOL
-- Non-circulating: 43,297,068 SOL
+- Circulating: 596,855,734 SOL
+- Non-circulating: 43,302,534 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $4,100,831,083.62 | $1,116,409,374.97 | $12,369,138,471.53 |
-| Ethereum | $32,911,886,379.16 | $1,002,067,701.45 | $131,506,487,523.81 |
-| Base | $4,087,393,846.87 | $845,630,302.26 | $5,189,592,663.55 |
-| Tron | $3,967,775,692.52 | $60,050,409 | $90,119,694,792.36 |
-| Arbitrum | $1,097,997,456.84 | $93,761,663.72 | $3,009,468,186.27 |
+| Solana | $4,117,902,321.48 | $1,139,906,819.97 | $12,387,767,215.55 |
+| Ethereum | $33,292,019,705.48 | $1,002,067,701.45 | $131,625,154,630.01 |
+| Base | $4,156,181,520.19 | $845,630,302.26 | $5,240,613,809.22 |
+| Tron | $3,979,064,991.93 | $60,050,409 | $90,115,912,815.17 |
+| Arbitrum | $1,109,116,429.19 | $93,761,663.72 | $3,000,138,875.09 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 556.24 | 442.25 | 66th |
-| Slot time (s) | 0.21 | 0.22 | 48th |
-| TVL (USD) | 4,100,831,083.62 | 5,365,771,831.53 | 17th |
-| SOL price (USD) | 60.25 | 91.30 | 18th |
-| DEX volume 24h (USD) | 1,116,409,374.97 | 1,582,952,703.63 | 20th |
+| Avg TPS | 553.73 | 442.24 | 66th |
+| Slot time (s) | 0.22 | 0.22 | 66th |
+| TVL (USD) | 4,117,902,321.48 | 5,333,217,511.14 | 19th |
+| SOL price (USD) | 60.39 | 90.47 | 19th |
+| DEX volume 24h (USD) | 1,139,906,819.97 | 1,579,882,217.57 | 21th |
 
 ## Ecosystem / Development News
 
