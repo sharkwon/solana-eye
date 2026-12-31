@@ -1,39 +1,39 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2026-12-31T02:41:22Z UTC — refresh every 60 min_
+_Auto-generated at 2026-12-31T10:52:17Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
-- 🔵 Validators Delinquent: 56 validators delinquent (0.04% of stake)
+- 🔵 Validators Delinquent: 56 validators delinquent (0.03% of stake)
 
 ## ❤️ Solana Health Score
 
-74.3/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+68.1/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
-| price_trend | 83.4 |
+| price_trend | 58.1 |
 | slot_time | 100.0 |
-| tps | 38.7 |
-| tvl_trend | 19.3 |
-| validators | 99.2 |
+| tps | 27.8 |
+| tvl_trend | 8.2 |
+| validators | 99.4 |
 
 ## Network Performance
 
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 579.96 |
-| Peak TPS | 607.08 |
-| Non-vote TPS | 579.96 |
-| Avg slot time | 0.2180 s |
-| Slot | 488,030,439 |
-| Block height | 466,029,135 |
+| Avg TPS (10 samples) | 417.71 |
+| Peak TPS | 491.70 |
+| Non-vote TPS | 417.71 |
+| Avg slot time | 0.2160 s |
+| Slot | 488,166,715 |
+| Block height | 466,165,358 |
 
 ### Epoch
 
-- Epoch 1129 — 70.01% complete (302,439/432,000 slots)
-- Slots remaining: 129,561
-- Total transactions (all-time): 573,747,014,202
+- Epoch 1130 — 1.55% complete (6,715/432,000 slots)
+- Slots remaining: 425,285
+- Total transactions (all-time): 573,818,682,774
 
 ## Validators
 
@@ -41,71 +41,71 @@ _Auto-generated at 2026-12-31T02:41:22Z UTC — refresh every 60 min_
 |---|---|
 | Active validators | 637 |
 | Delinquent validators | 56 |
-| Total active stake | 417,008,872 SOL |
-| Delinquent stake | 159,889 SOL (0.04%) |
-| Avg commission | 13.91% |
+| Total active stake | 416,386,182 SOL |
+| Delinquent stake | 142,854 SOL (0.03%) |
+| Avg commission | 13.59% |
 | Nakamoto coefficient | 17 (validators controlling >33% of active stake) |
 
 ### Top 20 Validators by Stake
 
 | Rank | Vote Account (prefix) | Stake (SOL) | Stake % | Commission |
 |---|---|---|---|---|
-| 1 | CcaHc2L4… | 17,255,460 | 4.14% | 7% |
-| 2 | he1iusun… | 16,295,537 | 3.91% | 0% |
-| 3 | 3N7s9zXM… | 11,624,551 | 2.79% | 0% |
-| 4 | 51JBzSTU… | 10,514,097 | 2.52% | 10% |
-| 5 | 8GbwASqd… | 9,891,075 | 2.37% | 0% |
-| 6 | 26pV97Ce… | 9,178,527 | 2.20% | 7% |
-| 7 | CatzoSMU… | 8,907,105 | 2.14% | 5% |
-| 8 | 9QU2QSxh… | 8,165,666 | 1.96% | 7% |
-| 9 | DumiCKHV… | 6,956,577 | 1.67% | 0% |
-| 10 | DdCNGDpP… | 6,610,882 | 1.58% | 5% |
-| 11 | GHViLgbr… | 6,322,981 | 1.52% | 10% |
-| 12 | CvSb7wdQ… | 5,048,142 | 1.21% | 5% |
-| 13 | 2tucttro… | 4,861,491 | 1.17% | 5% |
+| 1 | CcaHc2L4… | 17,295,942 | 4.15% | 7% |
+| 2 | he1iusun… | 16,157,164 | 3.88% | 0% |
+| 3 | 3N7s9zXM… | 11,533,974 | 2.77% | 0% |
+| 4 | 51JBzSTU… | 10,440,317 | 2.51% | 10% |
+| 5 | 8GbwASqd… | 9,892,609 | 2.38% | 0% |
+| 6 | 26pV97Ce… | 9,207,546 | 2.21% | 7% |
+| 7 | CatzoSMU… | 8,909,570 | 2.14% | 5% |
+| 8 | 9QU2QSxh… | 8,202,424 | 1.97% | 7% |
+| 9 | DumiCKHV… | 6,957,718 | 1.67% | 0% |
+| 10 | DdCNGDpP… | 6,614,213 | 1.59% | 5% |
+| 11 | GHViLgbr… | 6,335,823 | 1.52% | 10% |
+| 12 | CvSb7wdQ… | 5,048,791 | 1.21% | 5% |
+| 13 | 2tucttro… | 4,894,465 | 1.18% | 5% |
 | 14 | HZKopZYv… | 4,477,330 | 1.07% | 100% |
-| 15 | HimWQUK6… | 4,426,993 | 1.06% | 8% |
-| 16 | FKsC411d… | 4,228,350 | 1.01% | 7% |
-| 17 | 3ZYJxzCe… | 4,068,526 | 0.98% | 100% |
-| 18 | EcEowA4G… | 4,038,048 | 0.97% | 100% |
-| 19 | AZoCYB4V… | 4,010,982 | 0.96% | 100% |
-| 20 | G9x1mqew… | 3,988,920 | 0.96% | 100% |
+| 15 | HimWQUK6… | 4,427,685 | 1.06% | 8% |
+| 16 | FKsC411d… | 4,192,639 | 1.01% | 7% |
+| 17 | 3ZYJxzCe… | 4,047,966 | 0.97% | 100% |
+| 18 | EcEowA4G… | 4,032,940 | 0.97% | 100% |
+| 19 | G9x1mqew… | 4,027,848 | 0.97% | 100% |
+| 20 | AZoCYB4V… | 3,995,079 | 0.96% | 100% |
 
 ## Economics
 
 | Metric | Value |
 |---|---|
-| SOL price | $61.21 (+3.34% 24h) |
-| TVL | $3,953,502,314.93 (-3.07% 24h) |
+| SOL price | $60.78 (+0.81% 24h) |
+| TVL | $3,908,115,329.07 (-4.18% 24h) |
 | DEX volume 24h | $1,174,838,094.01 (+3.06%) |
-| Stablecoin supply | $12,102,816,768.50 |
+| Stablecoin supply | $12,075,807,432.16 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 596,851,733 SOL
-- Non-circulating: 43,306,210 SOL
+- Circulating: 596,906,795 SOL
+- Non-circulating: 43,311,513 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $3,953,502,314.93 | $1,174,838,094.01 | $12,102,816,768.50 |
-| Ethereum | $33,882,934,657.92 | $1,208,003,123.03 | $132,150,645,881.57 |
-| Base | $4,281,609,633.15 | $1,014,301,151.51 | $5,264,723,511.68 |
-| Tron | $4,042,362,888.13 | $45,170,695 | $90,223,986,560.92 |
-| Arbitrum | $1,134,051,242.40 | $163,007,091.79 | $3,004,316,972.57 |
+| Solana | $3,908,115,329.07 | $1,174,838,094.01 | $12,075,807,432.16 |
+| Ethereum | $33,753,773,891.94 | $1,183,226,174.02 | $132,050,284,731.00 |
+| Base | $4,299,897,829.52 | $1,014,296,092.51 | $5,289,668,157.08 |
+| Tron | $4,025,236,628.95 | $45,170,695 | $90,198,156,841.52 |
+| Arbitrum | $1,122,299,563.52 | $162,998,910.79 | $2,993,254,965.13 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 579.96 | 442.24 | 68th |
-| Slot time (s) | 0.22 | 0.22 | 86th |
-| TVL (USD) | 3,953,502,314.93 | 5,289,074,413.96 | 3th |
-| SOL price (USD) | 61.21 | 90.00 | 22th |
-| DEX volume 24h (USD) | 1,174,838,094.01 | 1,563,289,633.79 | 22th |
+| Avg TPS | 417.71 | 442.22 | 46th |
+| Slot time (s) | 0.22 | 0.22 | 66th |
+| TVL (USD) | 3,908,115,329.07 | 5,246,815,554.80 | 2th |
+| SOL price (USD) | 60.78 | 89.89 | 21th |
+| DEX volume 24h (USD) | 1,174,838,094.01 | 1,560,618,093.20 | 22th |
 
 ## Ecosystem / Development News
 
