@@ -1,112 +1,112 @@
 # 🟢 Solana Ecosystem Report
-_Auto-generated at 2027-01-01T08:16:54Z UTC — refresh every 60 min_
+_Auto-generated at 2027-01-01T16:46:06Z UTC — refresh every 60 min_
 
 ## ⚠️ Anomalies Detected
-- 🔵 Validators Delinquent: 56 validators delinquent (0.03% of stake)
-- 🔵 DEX Volume 24h Change Pct: DEX volume surged 6.3% in 24h
+- 🔵 Validators Delinquent: 58 validators delinquent (0.02% of stake)
+- 🔵 DEX Volume 24h Change Pct: DEX volume surged 10.1% in 24h
 
 ## ❤️ Solana Health Score
 
-73.4/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
+76.9/100 — FAIR (weighted blend of TPS, slot time, validator health, TVL/price trend, status page)
 
 | Component | Score |
 |---|---|
 | network_status | 100 |
-| price_trend | 38.4 |
+| price_trend | 73.6 |
 | slot_time | 100.0 |
-| tps | 24.4 |
-| tvl_trend | 97.4 |
-| validators | 99.4 |
+| tps | 38.9 |
+| tvl_trend | 56.6 |
+| validators | 99.6 |
 
 ## Network Performance
 
 | Metric | Value |
 |---|---|
 | Health | ok |
-| Avg TPS (10 samples) | 365.88 |
-| Peak TPS | 417.39 |
-| Non-vote TPS | 365.88 |
-| Avg slot time | 0.2160 s |
-| Slot | 488,523,117 |
-| Block height | 466,521,613 |
+| Avg TPS (10 samples) | 583.45 |
+| Peak TPS | 702.88 |
+| Non-vote TPS | 583.45 |
+| Avg slot time | 0.2150 s |
+| Slot | 488,664,512 |
+| Block height | 466,662,981 |
 
 ### Epoch
 
-- Epoch 1130 — 84.05% complete (363,117/432,000 slots)
-- Slots remaining: 68,883
-- Total transactions (all-time): 574,002,272,454
+- Epoch 1131 — 16.79% complete (72,512/432,000 slots)
+- Slots remaining: 359,488
+- Total transactions (all-time): 574,067,153,859
 
 ## Validators
 
 | Metric | Value |
 |---|---|
-| Active validators | 637 |
-| Delinquent validators | 56 |
-| Total active stake | 416,386,182 SOL |
-| Delinquent stake | 142,854 SOL (0.03%) |
-| Avg commission | 13.75% |
+| Active validators | 636 |
+| Delinquent validators | 58 |
+| Total active stake | 416,474,631 SOL |
+| Delinquent stake | 100,113 SOL (0.02%) |
+| Avg commission | 13.62% |
 | Nakamoto coefficient | 17 (validators controlling >33% of active stake) |
 
 ### Top 20 Validators by Stake
 
 | Rank | Vote Account (prefix) | Stake (SOL) | Stake % | Commission |
 |---|---|---|---|---|
-| 1 | CcaHc2L4… | 17,295,942 | 4.15% | 7% |
-| 2 | he1iusun… | 16,157,164 | 3.88% | 0% |
-| 3 | 3N7s9zXM… | 11,533,974 | 2.77% | 0% |
-| 4 | 51JBzSTU… | 10,440,317 | 2.51% | 10% |
-| 5 | 8GbwASqd… | 9,892,609 | 2.38% | 0% |
-| 6 | 26pV97Ce… | 9,207,546 | 2.21% | 7% |
-| 7 | CatzoSMU… | 8,909,570 | 2.14% | 5% |
-| 8 | 9QU2QSxh… | 8,202,424 | 1.97% | 7% |
-| 9 | DumiCKHV… | 6,957,718 | 1.67% | 0% |
-| 10 | DdCNGDpP… | 6,614,213 | 1.59% | 5% |
-| 11 | GHViLgbr… | 6,335,823 | 1.52% | 10% |
-| 12 | CvSb7wdQ… | 5,048,791 | 1.21% | 5% |
-| 13 | 2tucttro… | 4,894,465 | 1.18% | 5% |
+| 1 | CcaHc2L4… | 17,311,812 | 4.16% | 7% |
+| 2 | he1iusun… | 16,165,152 | 3.88% | 0% |
+| 3 | 3N7s9zXM… | 11,608,577 | 2.79% | 0% |
+| 4 | 51JBzSTU… | 10,494,489 | 2.52% | 10% |
+| 5 | 8GbwASqd… | 9,924,810 | 2.38% | 0% |
+| 6 | 26pV97Ce… | 9,232,012 | 2.22% | 7% |
+| 7 | CatzoSMU… | 9,033,637 | 2.17% | 5% |
+| 8 | 9QU2QSxh… | 8,217,889 | 1.97% | 7% |
+| 9 | DumiCKHV… | 6,958,563 | 1.67% | 0% |
+| 10 | DdCNGDpP… | 6,619,966 | 1.59% | 5% |
+| 11 | GHViLgbr… | 6,344,638 | 1.52% | 10% |
+| 12 | CvSb7wdQ… | 5,049,611 | 1.21% | 5% |
+| 13 | 2tucttro… | 4,964,846 | 1.19% | 5% |
 | 14 | HZKopZYv… | 4,477,330 | 1.07% | 100% |
-| 15 | HimWQUK6… | 4,427,685 | 1.06% | 8% |
-| 16 | FKsC411d… | 4,192,639 | 1.01% | 7% |
-| 17 | 3ZYJxzCe… | 4,047,966 | 0.97% | 100% |
-| 18 | EcEowA4G… | 4,032,940 | 0.97% | 100% |
-| 19 | G9x1mqew… | 4,027,848 | 0.97% | 100% |
-| 20 | AZoCYB4V… | 3,995,079 | 0.96% | 100% |
+| 15 | HimWQUK6… | 4,428,268 | 1.06% | 8% |
+| 16 | FKsC411d… | 4,193,203 | 1.01% | 7% |
+| 17 | 3ZYJxzCe… | 4,057,248 | 0.97% | 100% |
+| 18 | EcEowA4G… | 4,043,295 | 0.97% | 100% |
+| 19 | G9x1mqew… | 4,020,681 | 0.97% | 100% |
+| 20 | AZoCYB4V… | 4,016,979 | 0.96% | 100% |
 
 ## Economics
 
 | Metric | Value |
 |---|---|
-| SOL price | $60.09 (-1.16% 24h) |
-| TVL | $4,100,147,801.03 (+4.74% 24h) |
-| DEX volume 24h | $1,329,046,989.06 (+6.33%) |
-| Stablecoin supply | $12,382,672,177.56 |
+| SOL price | $60.64 (+2.36% 24h) |
+| TVL | $4,126,028,776.27 (+0.66% 24h) |
+| DEX volume 24h | $1,376,495,948.06 (+10.13%) |
+| Stablecoin supply | $12,399,656,284.45 |
 | Median tx fee | n/a SOL (n/a lamports) |
 | Est. fee revenue 24h | n/a SOL (sampled block meta.fee (estimates)) |
 
 ## Supply
 
-- Circulating: 596,945,307 SOL
-- Non-circulating: 43,272,519 SOL
+- Circulating: 597,000,209 SOL
+- Non-circulating: 43,277,994 SOL
 
 ## Cross-Chain Comparison
 
 | Chain | TVL | DEX 24h | Stablecoins |
 |---|---|---|---|
-| Solana | $4,100,147,801.03 | $1,329,046,989.06 | $12,382,672,177.56 |
-| Ethereum | $33,429,809,057.50 | $1,209,710,155.59 | $131,450,819,057.19 |
-| Base | $4,208,712,484.91 | $985,077,564.68 | $5,296,261,700.71 |
-| Tron | $4,007,565,007.05 | $37,561,249 | $90,149,031,851.09 |
-| Arbitrum | $1,098,426,165.00 | $187,067,612.31 | $3,048,988,729.33 |
+| Solana | $4,126,028,776.27 | $1,376,495,948.06 | $12,399,656,284.45 |
+| Ethereum | $33,499,711,295.31 | $1,209,710,155.59 | $131,757,689,731.72 |
+| Base | $4,182,591,845.38 | $985,077,564.68 | $5,309,834,852.80 |
+| Tron | $3,979,576,848.65 | $37,561,249 | $90,142,494,072.01 |
+| Arbitrum | $1,100,681,842.31 | $187,067,612.31 | $3,036,145,041.53 |
 
 ## Baselines · 30-Day History
 
 | Metric | Current | Median (30d) | Percentile |
 |---|---|---|---|
-| Avg TPS | 365.88 | 439.76 | 36th |
-| Slot time (s) | 0.22 | 0.22 | 66th |
-| TVL (USD) | 4,100,147,801.03 | 5,231,644,434.05 | 18th |
-| SOL price (USD) | 60.09 | 89.37 | 18th |
-| DEX volume 24h (USD) | 1,329,046,989.06 | 1,553,984,451.11 | 32th |
+| Avg TPS | 583.45 | 437.39 | 71th |
+| Slot time (s) | 0.21 | 0.22 | 49th |
+| TVL (USD) | 4,126,028,776.27 | 5,224,037,228.82 | 22th |
+| SOL price (USD) | 60.64 | 89.19 | 22th |
+| DEX volume 24h (USD) | 1,376,495,948.06 | 1,553,984,451.11 | 35th |
 
 ## Ecosystem / Development News
 
